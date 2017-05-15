@@ -43,3 +43,10 @@ open the file $MRB_SRCS/uboonecode/ups/product_deps and edit it to include the d
 
 Under the section titled: "We now define allowed qualifiers and the corresponding qualifiers for the dependencies. Make a table by adding columns before notes". Add a column, after the last product, but before the "notes" column.
 The entries, row-by-row, should be: larlite, e10:prof, e10:prof, e10:prof, e10:prof. Note that the qualifier "e10:prof" should match the exact specifications of the specific larlite ups product version you are setting up.
+
+Now we are ready to build the code:
+
+    cd $MRB_BUILDDIR
+    mrbsetenv
+    mrb i -j32 [if on uboonebuild01. Otherwise use -j4]
+    mrbslp
