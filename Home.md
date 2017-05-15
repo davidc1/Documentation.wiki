@@ -37,7 +37,7 @@ In our case this is:
 
     "larlite" "v06_26_02" "Linux64bit+2.6-2.12" "e10:prof" "current"  
   
-open the file $MRB_SRCS/uboonecode/ups/product_deps and edit it to include the dependency on the larlite ups product. Under the section titled: "Add the dependent product and version" include the line:
+open the file $MRB_SRCS/uboonecode/ups/product_deps and edit it to include the dependency on the larlite ups product. We will need to make two additions to this page. To guide you in doing so you can find an example file [here](https://github.com/davidc1/Documentation/blob/master/product_deps). Make sure you don't just copy paste and use the appropriate version required by your local setup. Under the section titled: "Add the dependent product and version" include the line:
     
     larlite    v06_26_02
 
