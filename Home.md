@@ -5,3 +5,5 @@
 2) running your own LArSoft -> LArLite translation: [here](https://github.com/davidc1/Documentation/wiki/running-larlite-translation).
 
 3) finding LArSoft formatted artROOT files w/ SAM: [here](https://github.com/davidc1/Documentation/wiki/Finding-LArSoft-artROOT-files-w--SAM).
+
+A comprehensive beginner's guide to using uboonecode can be found [here](https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Uboone_guide). You should read through this to start gaining independence in using the LArSoft / uboonecode tools.
