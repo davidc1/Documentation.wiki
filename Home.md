@@ -30,10 +30,16 @@ Now we will check out the uboonecode repository. This may take a while:
 Next, we need to make two changes to the repository's code in order to use it to convert LArSoft formatted files into LArLite readable data.
 Step 1: open the file $MRB_SRCS/uboonecode/uboone/CMakeLists.txt and uncomment the line add_subdirectory(LiteMaker).
 Step 2: We need to setup the larlite ups package appropriate for this version of uboonecode. Find the larlite ups version closest to (but smaller than) the version number of uboonecode you have setup:
-     ups list -aK+ larlite
+
+    ups list -aK+ larlite
+
 In our case this is:
-     "larlite" "v06_26_02" "Linux64bit+2.6-2.12" "e10:prof" "current"    
+
+    "larlite" "v06_26_02" "Linux64bit+2.6-2.12" "e10:prof" "current"  
+  
 open the file $MRB_SRCS/uboonecode/ups/product_deps and edit it to include the dependency on the larlite ups product. Under the section titled: "Add the dependent product and version" include the line:
-     larlite    v06_26_02
+    
+    larlite    v06_26_02
+
 Under the section titled: "We now define allowed qualifiers and the corresponding qualifiers for the dependencies. Make a table by adding columns before notes". Add a column, after the last product, but before the "notes" column.
 The entries, row-by-row, should be: larlite, e10:prof, e10:prof, e10:prof, e10:prof. Note that the qualifier "e10:prof" should match the exact specifications of the specific larlite ups product version you are setting up.
