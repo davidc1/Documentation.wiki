@@ -35,4 +35,5 @@ In our case this is:
     "larlite" "v06_26_02" "Linux64bit+2.6-2.12" "e10:prof" "current"    
 open the file $MRB_SRCS/uboonecode/ups/product_deps and edit it to include the dependency on the larlite ups product. Under the section titled: "Add the dependent product and version" include the line:
     larlite    v06_26_02
-Under the section titled: "We now define allowed qualifiers and the corresponding qualifiers for the depedencies. Make a table by adding columns before notes". Add a column, after the last product, but before the "notes" column.
+Under the section titled: "We now define allowed qualifiers and the corresponding qualifiers for the dependencies. Make a table by adding columns before notes". Add a column, after the last product, but before the "notes" column.
+The entries, row-by-row, should be: larlite, e10:prof, e10:prof, e10:prof, e10:prof. Note that the qualifier "e10:prof" should match the exact specifications of the specific larlite ups product version you are setting up.
