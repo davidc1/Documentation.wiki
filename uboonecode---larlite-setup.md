@@ -29,6 +29,7 @@ Now we will check out the uboonecode repository. This may take a while:
 
 And we want to use the specific uboonecode version we are setting up:
 
+    cd uboonecode
     git checkout v06_26_02
 
 Next, we need to make two changes to the repository's code in order to use it to convert LArSoft formatted files into LArLite readable data.
