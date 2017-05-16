@@ -24,8 +24,12 @@ Next, create a new directory in your /app/ area where you want your local reposi
     
 Now we will check out the uboonecode repository. This may take a while:
 
-    cd $MRB_SRCS/
+    cd $MRB_SOURCE/
     mrb g uboonecode
+
+And we want to use the specific uboonecode version we are setting up:
+
+    git checkout v06_26_02
 
 Next, we need to make two changes to the repository's code in order to use it to convert LArSoft formatted files into LArLite readable data.
 Step 1: open the file $MRB_SRCS/uboonecode/uboone/CMakeLists.txt and uncomment the line add_subdirectory(LiteMaker).
