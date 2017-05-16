@@ -32,7 +32,7 @@ And we want to use the specific uboonecode version we are setting up:
     git checkout v06_26_02
 
 Next, we need to make two changes to the repository's code in order to use it to convert LArSoft formatted files into LArLite readable data.
-Step 1: open the file $MRB_SRCS/uboonecode/uboone/CMakeLists.txt and uncomment the line add_subdirectory(LiteMaker).
+Step 1: open the file $MRB_SOURCE/uboonecode/uboone/CMakeLists.txt and uncomment the line add_subdirectory(LiteMaker).
 Step 2: We need to setup the larlite ups package appropriate for this version of uboonecode. Find the larlite ups version closest to (but smaller than) the version number of uboonecode you have setup:
 
     ups list -aK+ larlite
