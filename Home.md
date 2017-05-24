@@ -6,4 +6,6 @@
 
 3) finding LArSoft formatted artROOT files w/ SAM: [here](https://github.com/davidc1/Documentation/wiki/Finding-LArSoft-artROOT-files-w--SAM).
 
+4) running 2D michel tagging in larsoft. [here](https://github.com/davidc1/Documentation/wiki/Running-2D-Michel-Tagging-in-LArSoft).
+
 A comprehensive beginner's guide to using uboonecode can be found [here](https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Uboone_guide). You should read through this to start gaining independence in using the LArSoft / uboonecode tools.
