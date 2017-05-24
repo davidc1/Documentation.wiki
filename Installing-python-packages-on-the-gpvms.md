@@ -16,3 +16,11 @@ You can now install packages with the command used for the examples below:
     bin/pip install --user pandas
     bin/pip install --user root_numpy
     bin/pip install --user scipy
+
+Finally, to use these packages, any time you log on to the gpvms:
+
+    source /grid/fermiapp/products/uboone/setup_uboone.sh
+    setup uboonecode v06_26_01_03 -qe10:prof
+    export PYTHONPATH=/uboone/app/users/$USER/python_install/lib/python2.7/site-packages:$PYTHONPATH
+
+Test whether the packages are available to you by entering python interactively (`python` on the terminal) and importing the packages.
