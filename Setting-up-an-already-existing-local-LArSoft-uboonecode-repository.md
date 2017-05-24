@@ -1,7 +1,9 @@
 If you have already checked out and built uboonecode and simply need to set it up in order to run larsoft commands you can follow these instructions.
 
 What if you haven't checked out the uboonecode repository and built it a first time? Instructions are here:
+
 How to: [setup uboonecode so that you can translate files into larlite format](https://github.com/davidc1/Documentation/wiki/uboonecode---larlite-setup).
+
 How to: [setup uboonecode and specifically building the SNStreamSim modules](https://github.com/davidc1/Documentation/wiki/Running-Supernova-Compression-emulation-in-LArSoft).
 
 Assumptions on version numbers and paths, which you should edit to fit your needs:
