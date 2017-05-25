@@ -4,11 +4,11 @@ Running the larsoft-larlite translation requires an input artROOT file which con
 
 You can find fhicl files relevant for performing the translation at the path:
 
-    $MRB_SRCS/uboonecode/uboone/LiteMaker/job/
+    $MRB_SOURCE/uboonecode/uboone/LiteMaker/job/
 
 An example fhicl file can be found at the path below. I will refer to this as the "main" fhicl file.
 
-    $MRB_SRCS/uboonecode/uboone/LiteMaker/job/litedata/larlite_maker_datamin.fcl
+    $MRB_SOURCE/uboonecode/uboone/LiteMaker/job/litedata/larlite_maker_datamin.fcl
 
 With the fhicl and input artROOT file, you are now ready to run the module:
 
