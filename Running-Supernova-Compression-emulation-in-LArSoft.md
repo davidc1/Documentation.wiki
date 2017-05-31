@@ -14,7 +14,7 @@ Now create a new uboonecode local repository:
     cd $MRB_SOURCE
     mrb g uboonecode
 
-Next make some changes to the repository to build the Michel modules. From the file $MRB_SOURCE/uboone/uboonecode/CMakeLists.txt un-comment the line `add_subdirectory(SNStreamSim)`.
+Next make some changes to the repository to build the Michel modules. From the file $MRB_SOURCE/uboonecode/uboone/CMakeLists.txt un-comment the line `add_subdirectory(SNStreamSim)`.
 
 Now you are ready to build:
 
