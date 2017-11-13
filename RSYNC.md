@@ -1,0 +1,1 @@
+     rsync -avzh --progress --include "*.root" --exclude "Phys*.root" /path/local/input user@host:/path/output
