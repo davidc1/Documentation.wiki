@@ -1,0 +1,28 @@
+For submitting grid jobs for larsoft a tutorial can be found [here](https://cdcvs.fnal.gov/redmine/projects/larbatch/wiki/User_guide) with a more general page with background information [here](https://cdcvs.fnal.gov/redmine/projects/larbatch/wiki/MicroBooNE_Reco_Processing_Example_MCC8).
+
+If any of these instructions are unclear please provide feedback.
+
+
+SUBMISSION:
+
+make tar file:
+    make_tar_uboone.sh -d localProducts_larsoft_v05_04_00_e9_prof/ local.tar
+
+project.py:
+    project.py --xml NAME.xml --stage STAGE --submit (--clean to remove dirs)
+
+check status:
+     jobsub_q --user=USERID
+
+# prestaging
+    samweb prestage-dataset
+
+JOBSUB:
+
+Get info on specific job:
+
+    jobsub_q --better-analyze --jobid=JOBID
+
+Fetch job log:
+
+    jobsub_fetchlog --jobid=JOBID
