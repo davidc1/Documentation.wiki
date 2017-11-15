@@ -6,9 +6,11 @@ If any of these instructions are unclear please provide feedback.
 SUBMISSION:
 
 make tar file:
+
     make_tar_uboone.sh -d localProducts_larsoft_v05_04_00_e9_prof/ local.tar
 
 project.py:
+
     project.py --xml NAME.xml --stage STAGE --submit (--clean to remove dirs)
 
 check status:
