@@ -1,0 +1,1 @@
+    cetskelgen -v -d /path/to/dir/ -e beginJob -e endJob producer [analyzer/filter] ModuleName
