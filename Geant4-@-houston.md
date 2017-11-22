@@ -1,0 +1,25 @@
+Instructions: http://geant4.in2p3.fr/2013/resources/L3-Linux.pdf
+
+How to run example:
+http://geant4.web.cern.ch/geant4/UserDocumentation/Doxygen/examples_doc/html/README_HowToRun.html
+
+Implementing Hits and HitCollections [slides]:
+
+http://www-geant4.kek.jp/g4users/g4tut07/docs/SensitiveDetector.pdf
+
+physics lists:
+http://geant4.slac.stanford.edu/SLACTutorial14/Physics1.pdf
+
+Example P01: integrating ROOT:
+http://geant4.web.cern.ch/geant4/UserDocumentation/Doxygen/examples_doc/html/ExampleP01.html
+
+
+
+@ Nevis:
+
+bash
+module load geant4
+module load root/06.04.00	
+cd /a/home/houston/dcaratelli/GEANT4/B1/build/
+
+./exampleB1 runDC.mac
