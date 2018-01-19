@@ -37,3 +37,5 @@ in .mac add:
 
     /tracking/storeTrajectory 1
 
+Then implement how to access track info from the bottom of this page:
+http://geant4.slac.stanford.edu/Tips/event/3.html
