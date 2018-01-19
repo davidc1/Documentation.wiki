@@ -32,7 +32,7 @@ G4 Testing / Validation:
 http://geant4.cern.ch/collaboration/working_groups/electromagnetic/tests.shtml
 
 
-# Tracking particle tracks:
+###  Tracking particle tracks:
 in .mac add: 
 
     /tracking/storeTrajectory 1
