@@ -32,10 +32,12 @@ G4 Testing / Validation:
 http://geant4.cern.ch/collaboration/working_groups/electromagnetic/tests.shtml
 
 
-Tracking particle tracks:
+# Tracking particle tracks:
 in .mac add: 
 
     /tracking/storeTrajectory 1
 
 Then implement how to access track info from the bottom of this page:
 http://geant4.slac.stanford.edu/Tips/event/3.html
+
+G4Trajectory class reference here: http://www.apc.univ-paris7.fr/~franco/g4doxy/html/classG4Trajectory.html
