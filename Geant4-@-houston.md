@@ -19,10 +19,10 @@ http://geant4.web.cern.ch/geant4/UserDocumentation/Doxygen/examples_doc/html/Exa
 
 @ Nevis:
 
-bash
-module load geant4
-module load root/06.04.00	
-cd /a/home/houston/dcaratelli/GEANT4/B1/build/
+    bash
+    module load geant4
+    module load root/06.04.00	
+    cd /a/home/houston/dcaratelli/GEANT4/B1/build/
 
 ./exampleB1 runDC.mac
 
@@ -30,3 +30,10 @@ cd /a/home/houston/dcaratelli/GEANT4/B1/build/
 G4 Testing / Validation:
 
 http://geant4.cern.ch/collaboration/working_groups/electromagnetic/tests.shtml
+
+
+Tracking particle tracks:
+in .mac add: 
+
+    /tracking/storeTrajectory 1
+
