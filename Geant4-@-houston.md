@@ -41,3 +41,5 @@ Then implement how to access track info from the bottom of this page:
 http://geant4.slac.stanford.edu/Tips/event/3.html
 
 G4Trajectory class reference here: http://www.apc.univ-paris7.fr/~franco/g4doxy/html/classG4Trajectory.html
+
+Important! return of GetTrajectoryContainer is G4VTrajectory which does not have much info, unlike G4Trajectory, which inherits from G4VTrajectory, and contains process information.
