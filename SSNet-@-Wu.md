@@ -10,4 +10,6 @@ To run:
 
 input.root is the LArCV file with image data. out.root will contain LArCV SSNet pixel tagging output.
 
-Currently storing files @ /data/dcaratelli/ccpi0/
+Currently storing files @ 
+- /data/dcaratelli/ccpi0/ [Marco CCinclusive MCC8.3]
+- /data/dcaratelli/sel2ccpi0/ [sel2 ccpi0 fileer MCC8.6]
