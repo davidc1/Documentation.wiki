@@ -4,5 +4,5 @@ SSNet -> LArSoft hit creation incorporated into uboonecode repository's DL_br br
 Instructions for running SSNet pixel tagging available [here](https://github.com/davidc1/Documentation/wiki/SSNet-@-Wu).
 
 Currently storing output of "Selection 2" ([DocDB 12671](https://microboone-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=12671)) at:
-    /pnfs/uboone/scratch/users/davidc/ccpi0
-    /pnfs/uboone/scratch/users/davidc/ccpi0_ssnet
+    `/pnfs/uboone/scratch/users/davidc/ccpi0`
+    `/pnfs/uboone/scratch/users/davidc/ccpi0_ssnet`
