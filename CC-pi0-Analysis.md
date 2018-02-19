@@ -8,9 +8,17 @@ Currently storing output of "Selection 2" ([DocDB 12671](https://microboone-docd
     /pnfs/uboone/scratch/users/davidc/ccpi0
     /pnfs/uboone/scratch/users/davidc/ccpi0_ssnet
 
+Save CC interaction vertex [MODULE NAME] @
+
+    /pnfs/uboone/scratch/users/davidc/ccvertex/
+
 Photon cluster making from SSNet hits:
 
     /uboone/app/users/davidc/gammacatcher/srcs/uboonecode/uboone/GammaCatcher/run_ssnetclustering.fcl
+
+Output @
+
+    /pnfs/uboone/scratch/users/davidc/ssnetclustering/
 
 Test file @
 
