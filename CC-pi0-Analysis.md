@@ -20,10 +20,10 @@ Output @
 
     /pnfs/uboone/scratch/users/davidc/ssnetclustering/
 
-Test file @
+Test files @
 
     /uboone/data/users/davidc/CCvtx.root
-
+    /uboone/data/users/davidc/CCvtx_proximity.root
 
 
 @ CosmicFilter_module.cc
