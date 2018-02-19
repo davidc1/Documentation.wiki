@@ -26,8 +26,6 @@ Test file @
 
 
 
-To Do:
-
 @ CosmicFilter_module.cc
 
 Additional cosmic-removal after SSNet:
