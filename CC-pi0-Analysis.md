@@ -33,6 +33,6 @@ take all pandoraCosmic tracks which pass within ROI of vertex, but not associate
 
     /pnfs/uboone/scratch/users/davidc/ssnetclustering_cosmicremoval/
 
-Running merging/matching/3dreco:
+Running merging/matching/3dreco. Example output:
 
     /uboone/app/users/davidc/v06_67_01/srcs/uboonecode/uboone/BasicShowerReco/ClusterMerging/mergematch.root
