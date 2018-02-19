@@ -31,4 +31,4 @@ Test files @
 Additional cosmic-removal after SSNet:
 take all pandoraCosmic tracks which pass within ROI of vertex, but not associated to vertex. Apply quality cut on length to make sure they are muons. Remove all hits associated to these tracks, as well as all hits from delta-ray PFParticles associated. Output stored @
 
-    /pnfs/uboone/scratch/users/davidc/ssnetclustering/
+    /pnfs/uboone/scratch/users/davidc/ssnetclustering_cosmicremoval/
