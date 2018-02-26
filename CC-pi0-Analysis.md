@@ -1,3 +1,9 @@
+SAMPLES:
+(see page here: https://docs.google.com/spreadsheets/d/1bjVFToPnG4vSJee2Uv_bgkHSiHXRrYfMi9tvw8JQ1AM/edit#gid=1616018725)
+
+MC high-stats: zennamo_v1_CCpizeroHighStats_detsyst_cv
+DATA 5E19 unblinded: prod_reco_optfilter_bnb_v11_unblind_mcc8
+
 Reconstruction being incorporated into LArSoft currently under uboonecode/[BasicShowerReco](https://github.com/davidc1/BasicShowerReco) in v 06_50_00.
 
 SSNet -> LArSoft hit creation incorporated into uboonecode repository's DL_br branch with [this commit](https://cdcvs.fnal.gov/redmine/projects/uboonecode/repository/revisions/72fbbf9458f0b70c9c643d80c62f0dc3d8e3abbd).
