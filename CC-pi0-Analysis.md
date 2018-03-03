@@ -1,3 +1,13 @@
+CC "selection2" filter:
+
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_11/ccpi0_herb/0301/prod_reco_optfilter_bnb_v11_unblind_mcc8b1/
+
+Pixel tagging:
+
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_11/ccpi0_supera/0301/prod_reco_optfilter_bnb_v11_unblind_mcc8b1/
+
+
+
 SAMPLES:
 (see page here: [JZ samples](https://docs.google.com/spreadsheets/d/1bjVFToPnG4vSJee2Uv_bgkHSiHXRrYfMi9tvw8JQ1AM/edit#gid=1616018725))
 
