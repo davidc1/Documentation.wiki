@@ -1,3 +1,5 @@
+1) Creating SUPERA objects from LArSoft
+
 Work area @ /data/dcaratelli/ssnet_example/
 
     cd sw
