@@ -6,6 +6,10 @@ Pixel tagging:
 
     /pnfs/uboone/scratch/users/davidc/v06_26_01_11/ccpi0_supera/0301/prod_reco_optfilter_bnb_v11_unblind_mcc8b1/
 
+Supera output @ Wu:
+
+    /data/dcaratelli/sel2ccpi0_0301/
+
 
 
 SAMPLES:
