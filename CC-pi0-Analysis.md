@@ -10,6 +10,9 @@ Supera output @ Wu:
 
     /data/dcaratelli/sel2ccpi0_0301/
 
+SSNet output @ gpvm:
+
+    /uboone/data/users/davidc/sel2ccpi0_0301
 
 
 SAMPLES:
