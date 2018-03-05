@@ -1,5 +1,6 @@
 CC "selection2" filter:
 
+    /uboone/app/users/davidc/v06_26_01_11/grid/grid_herb.xml
     /pnfs/uboone/scratch/users/davidc/v06_26_01_11/ccpi0_herb/0301/prod_reco_optfilter_bnb_v11_unblind_mcc8b1/
 
 Pixel tagging:
@@ -13,6 +14,10 @@ Supera output @ Wu:
 SSNet output @ gpvm:
 
     /uboone/data/users/davidc/sel2ccpi0_0301
+
+SSNet -> LArSoft:
+
+    /uboone/app/users/davidc/v06_26_01_10/grid/ccpi0/grid_ssnet_herb.xml
 
 
 SAMPLES:
