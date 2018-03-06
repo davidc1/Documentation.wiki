@@ -18,6 +18,7 @@ SSNet output @ gpvm:
 
 SSNet -> LArSoft:
 
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_10/ssnet_herb/0301/prod_reco_optfilter_bnb_v11_unblind_mcc8b1/
     /uboone/app/users/davidc/v06_26_01_10/grid/ccpi0/grid_ssnet_herb.xml
 
 
