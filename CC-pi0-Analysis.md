@@ -40,7 +40,8 @@ v06_67_01 [running on sel2 output]
 
 v06_26_01_10 [running on 5E19]
 
-    HERE
+    /uboone/app/users/davidc/gammacatcher/grid/grid_pi0eventfilter_herb.xml
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_10/pi0eventfilter/0308/prod_reco_optfilter_bnb_v11_unblind_mcc8b1/
 
 SAMPLES:
 (see page here: [JZ samples](https://docs.google.com/spreadsheets/d/1bjVFToPnG4vSJee2Uv_bgkHSiHXRrYfMi9tvw8JQ1AM/edit#gid=1616018725))
