@@ -32,6 +32,15 @@ Pi0 filter (57/3060 pass):
 
     /uboone/data/users/davidc/sel2ccpi0_0301/outputshowers.root
 
+Hand-Scan filters:
+
+v06_67_01 [running on sel2 output]
+
+    /uboone/data/users/davidc/sel2ccpi0_0301/pi0eventfilter.root
+
+v06_26_01_10 [running on 5E19]
+
+    HERE
 
 SAMPLES:
 (see page here: [JZ samples](https://docs.google.com/spreadsheets/d/1bjVFToPnG4vSJee2Uv_bgkHSiHXRrYfMi9tvw8JQ1AM/edit#gid=1616018725))
