@@ -28,6 +28,11 @@ Proximity & ShowerReco:
     /uboone/app/users/davidc/v06_67_01/grid/grid_showerreco_herb.xml
     /pnfs/uboone/scratch/users/davidc/v06_67_01/showerreco_herb/0307/prod_reco_optfilter_bnb_v11_unblind_mcc8b1/
 
+Pi0 filter (57/3060 pass):
+
+    /uboone/data/users/davidc/sel2ccpi0_0301/outputshowers.root
+
+
 SAMPLES:
 (see page here: [JZ samples](https://docs.google.com/spreadsheets/d/1bjVFToPnG4vSJee2Uv_bgkHSiHXRrYfMi9tvw8JQ1AM/edit#gid=1616018725))
 
