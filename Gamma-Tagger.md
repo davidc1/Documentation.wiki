@@ -5,7 +5,7 @@ on gpvm machines:
     source /grid/fermiapp/products/uboone/setup_uboone.sh
     setup uboonecode  v06_26_01_11 -q e10:prof
     
-setup local v06_26_01_11 repository.
+setup local v06_26_01_11 repository. See details at this link: [https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Uboone_guide](getting started with LArSoft).
 
 1st time: 
 
