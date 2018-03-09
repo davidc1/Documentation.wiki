@@ -15,3 +15,22 @@ setup local v06_26_01_11 repository.
     git checkout develop
     emacs ../CMakeLists.txt
     add line: add_subdirectory(GammaCatcher)
+
+to build (1st time):
+
+    cd $MRB_BUILDDIR
+    mrbsetenv
+    mrb i -j
+    mrbslp
+
+to recompile after having made changes to already existing modules:
+
+    cd $MRB_BUILDDIR/uboonecode/uboone/GammaCatcher
+    make install -j
+
+What is in the GammaCatcher repository?
+
+* HitMaker_module.cc : a module to reconstruct 2D hits based on noise-filtered waveforms. Allows to reconstruct hits with lower thresholds then those applied in our standard reconstrction.
+* ProximityClustering_module.cc : a module to create 2D clusters based on hit proximity. Easy method to identify contiguous energy deposits by the same particle.
+* CCVertex_module.cc : a module that takes the output of an already processed neutrino reconstruction filter and creates a neutrino vertex object.
+* PhotonAna_module.cc and NeutrinoGammas_module.cc : both do some analysis. Currently rudimentary.
