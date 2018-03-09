@@ -34,3 +34,7 @@ What is in the GammaCatcher repository?
 * ProximityClustering_module.cc : a module to create 2D clusters based on hit proximity. Easy method to identify contiguous energy deposits by the same particle.
 * CCVertex_module.cc : a module that takes the output of an already processed neutrino reconstruction filter and creates a neutrino vertex object.
 * PhotonAna_module.cc and NeutrinoGammas_module.cc : both do some analysis. Currently rudimentary.
+
+To run proximity clustering:
+
+lar -c run_proximityclustering.fcl -s INPUTFILE
