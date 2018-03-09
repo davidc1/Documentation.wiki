@@ -6,7 +6,8 @@ on gpvm machines:
     setup uboonecode  v06_26_01_11 -q e10:prof
     
 setup local v06_26_01_11 repository.
-1st time: 
+1st time: '
+
     cd srcs/uboonecode/uboone/
     git clone https://github.com/davidc1/GammaCatcher
     cd GammaCatacher
