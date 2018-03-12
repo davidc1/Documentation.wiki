@@ -49,6 +49,11 @@ SAMPLES:
 MC high-stats: zennamo_v1_CCpizeroHighStats_detsyst_cv
 DATA 5E19 unblinded: prod_reco_optfilter_bnb_v11_unblind_mcc8
 
+OVERLAY:
+
+    ecohen_physical_files_adi_prodgenie_bnb_nu_uboone_overlay_cosmic_data_100K_reco2
+    /uboone/app/users/davidc/v06_26_01_11/grid/grid_truthfilter.xml
+
 Reconstruction being incorporated into LArSoft currently under uboonecode/[BasicShowerReco](https://github.com/davidc1/BasicShowerReco) in v 06_50_00.
 
 SSNet -> LArSoft hit creation incorporated into uboonecode repository's DL_br branch with [this commit](https://cdcvs.fnal.gov/redmine/projects/uboonecode/repository/revisions/72fbbf9458f0b70c9c643d80c62f0dc3d8e3abbd).
