@@ -54,6 +54,8 @@ OVERLAY:
     ecohen_physical_files_adi_prodgenie_bnb_nu_uboone_overlay_cosmic_data_100K_reco2
     /uboone/app/users/davidc/v06_26_01_11/grid/grid_truthfilter.xml
     /uboone/app/users/davidc/v06_26_01_11/grid/overlay.txt
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_11/ccpi0_supera/0312/overlay/ -> SSNet
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_10/ssnet_herb/0312/overlay/ -> SSNet in LArSoft
 
 Reconstruction being incorporated into LArSoft currently under uboonecode/[BasicShowerReco](https://github.com/davidc1/BasicShowerReco) in v 06_50_00.
 
