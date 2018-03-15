@@ -56,6 +56,7 @@ OVERLAY:
     /uboone/app/users/davidc/v06_26_01_11/grid/overlay.txt
     /pnfs/uboone/scratch/users/davidc/v06_26_01_11/ccpi0_supera/0312/overlay/ -> SSNet
     /pnfs/uboone/scratch/users/davidc/v06_26_01_10/ssnet_herb/0312/overlay/ -> SSNet in LArSoft
+    /pnfs/uboone/scratch/users/davidc/v06_67_01/showerreco_herb/0312/overlay/*/showerreco_full.root -> Full reco output
 
 Reconstruction being incorporated into LArSoft currently under uboonecode/[BasicShowerReco](https://github.com/davidc1/BasicShowerReco) in v 06_50_00.
 
