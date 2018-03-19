@@ -100,3 +100,13 @@ Example @
 Running merging/matching/3dreco. Example output:
 
     /uboone/app/users/davidc/v06_67_01/srcs/uboonecode/uboone/BasicShowerReco/ClusterMerging/mergematch.root
+
+
+
+DEBUG:
+
+* run 6866, ev 1553. 
+    * Matching fails on drift-direction shower.
+    * shower start point seems offset in U/V planes.
+    /pnfs/uboone/scratch/users/davidc/v06_67_01/proximity_herb/0312/overlay/5008382_32/showerreco.root
+
