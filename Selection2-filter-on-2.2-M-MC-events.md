@@ -15,3 +15,4 @@ xml/output for filter @:
 pixel-tagging @:
 
     /uboone/app/users/davidc/v06_26_01_11/grid/grid_supera_mcc87.xml
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_11/ccpi0_supera/0319/prodgenie_bnb_nu_cosmic_uboone_mcc8.7_reco2/00/
