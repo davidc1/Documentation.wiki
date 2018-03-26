@@ -8,4 +8,20 @@ Output of [geometry test module](https://github.com/davidc1/GammaCatcher/blob/de
 
 * Going from 2D hits to cm coordinates:
 
+For hits: 
+
+    (hit->PeakTime() - detp->TriggerOffset()) * _time2cm,
+    hit->WireID().Wire * _wire2cm,
+
+For clusters:
+
+    auto const& w = clus->EndWire()   * _wire2cm;
+    auto const& t = (clus->EndTick()   - detp->TriggerOffset()) * _time2cm;
+
+
 * Going from 3D points to 2D cm coordinates:
+
+To go from 3D points from reconstructed tracks/vertices to 2D wire/time coordinates in cm units:
+
+      auto wire = geom->WireCoordinate(vtx[1],vtx[2],geo::PlaneID(0,0,pl)) * _wire2cm;
+      auto time = vtx[0];
