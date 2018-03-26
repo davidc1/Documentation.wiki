@@ -1,4 +1,4 @@
-Output of (geometry test module)[https://github.com/davidc1/GammaCatcher/blob/develop/TestGeometry_module.cc]:
+Output of [geometry test module](https://github.com/davidc1/GammaCatcher/blob/develop/TestGeometry_module.cc):
 
 wire2cm : 0.3
 time2cm : 0.0557179
