@@ -26,3 +26,7 @@ pixel-tagging @:
 @ Nevis:
  
     /data/dcaratelli/sel2ccpi0_0319
+
+SSNet pixel-tagged @ FNAL:
+
+    /pnfs/uboone/scratch/users/davidc/v06_26_01_10/ssnet_herb/0319/prodgenie_bnb_nu_cosmic_uboone_mcc8.7_reco2/00/
