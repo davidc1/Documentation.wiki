@@ -31,3 +31,4 @@ SSNet pixel-tagged @ FNAL:
 
     /uboone/app/users/davidc/v06_26_01_10/grid/ccpi0/grid_ssnet_herb_mcc87.xml
     /pnfs/uboone/scratch/users/davidc/v06_26_01_10/ssnet_herb/0319/prodgenie_bnb_nu_cosmic_uboone_mcc8.7_reco2/00/
+    as definition: davidc_sel2ccpi0_ssnet_00
