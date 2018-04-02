@@ -20,6 +20,12 @@ To run:
 
 input.root is the LArCV file with image data. out.root will contain LArCV SSNet pixel tagging output.
 
+Example batch processing @ gpvm machines which can be run with nohup is here:
+/home/dcaratelli/ssnet_pi0/batch_ssnet_00.py
+Also shows location of where files are stored.
+
+THIS IS THE END OF RUNNING SSNET TAGGING @ NEVIS GPVMs
+
 Currently storing files @ 
 - /data/dcaratelli/ccpi0/ [Marco CCinclusive MCC8.3]
 - /data/dcaratelli/sel2ccpi0/ [sel2 ccpi0 fileer MCC8.6]
