@@ -1,3 +1,11 @@
+Start by following setup instructions here:
+
+https://github.com/NevisUB/ssnet_example
+
+Your code will need the following change: all .cfg files should have "ImageProducer: "tpc"" changed to "ImageProducer: "wire"". See the full git diff below:
+
+http://www.nevis.columbia.edu/~dcaratelli/showandtell/differences.txt
+
 1) Creating SUPERA objects from LArSoft
 
 Work area @ /data/dcaratelli/ssnet_example/
