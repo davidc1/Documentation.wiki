@@ -1,4 +1,4 @@
-h1 v13:
+# v13:
 
 input definition:
 
@@ -6,7 +6,7 @@ input definition:
 
 
 
-h1 v12 "Columbia" 
+# v12 "Columbia" 
 
 Output of SSNet pixel tagging imported back to LArSoft:
 
