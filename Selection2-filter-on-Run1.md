@@ -1,4 +1,4 @@
-v13:
+h1 v13:
 
 input definition:
 
@@ -6,6 +6,8 @@ input definition:
 
 
 
-"Columbia" Output of SSNet pixel tagging imported back to LArSoft:
+h1 v12 "Columbia" 
+
+Output of SSNet pixel tagging imported back to LArSoft:
 
     /pnfs/uboone/persistent/users/davidc/ccpi0_run1/
