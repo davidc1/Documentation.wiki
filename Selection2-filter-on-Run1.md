@@ -3,10 +3,12 @@
 input definition:
 
     prod_reco_optfilter_bnb_ccpi0_v13_mcc8
+    prod_reco_optfilter_bnb_ccinclusive_v13_mcc8
 
 Only non-empty files:
 
     davidc_prod_reco_optfilter_bnb_ccpi0_v13_mcc8_nonempty
+    davidc_prod_reco_optfilter_bnb_ccinclusive_v13_mcc8_nonempty
 
 SSNet hit definition:
 
