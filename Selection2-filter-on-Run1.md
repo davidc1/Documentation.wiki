@@ -13,6 +13,7 @@ Only non-empty files:
 SSNet hit definition:
 
     davidc_sel2ccpi0_run1
+    davidc_ccinclusive_run1
 
 
 ## v12 "Columbia":
