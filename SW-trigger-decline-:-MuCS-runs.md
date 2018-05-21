@@ -32,6 +32,6 @@ As a first goal, we should produce:
 - a timing distribution of flash_times, to observe the spike at [-1.0, -0.8] us associated with MuCS tracks.
 - For all events which have a flash consistent with the timing constraint above, we want to select the track which has the flag "trkcosmictype_tagger_pandoraCosmic" set to -1. For this track, we can measure the track length as the 3D distance between start- and end-points. We can then study the track length / flash PE, for the selected flash and track, as a function of "evttime".
 
-Below is an example script which accesses information associated to these tracks. Not all of the code listed is relevant.
+Below is an example script which accesses information associated to these tracks. Not all of the code listed is relevant. In the example below, "trackkalmanhit" should be replaced with "pandoraCosmic".
 
 ![mucs](http://www.nevis.columbia.edu/~dcaratelli/showandtell/example_mucs.png)
