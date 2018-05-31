@@ -12,3 +12,9 @@ Definitions of interest:
     File count:	 119173
     Total size:	 185162318163924
     Event count: 4862217
+
+Stride 10 definitions:
+
+    davidc_prod_extbnb_swizzle_inclusive_v3_stride10
+    davidc_prod_extbnb_swizzle_inclusive_v4_stride10
+    davidc_prod_extbnb_swizzle_inclusive_v5_stride10
