@@ -18,3 +18,9 @@ Stride 10 definitions:
     davidc_prod_extbnb_swizzle_inclusive_v3_stride10
     davidc_prod_extbnb_swizzle_inclusive_v4_stride10
     davidc_prod_extbnb_swizzle_inclusive_v5_stride10
+
+Stride 100 definitions:
+
+    davidc_prod_extbnb_swizzle_inclusive_v3_stride100
+    davidc_prod_extbnb_swizzle_inclusive_v4_stride100
+    davidc_prod_extbnb_swizzle_inclusive_v5_stride100
