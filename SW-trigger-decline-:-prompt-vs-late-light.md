@@ -1,3 +1,14 @@
+This analysis concerns the study of promt-to-late light ratio as a function of time in MicroBooNE PMT data.
+
+![extbnbwf](http://www.nevis.columbia.edu/~dcaratelli/showandtell/extbnbwf.png)
+
+Datasets are available here:
+
+    /pnfs/uboone/scratch/users/davidc/v06_74_00/pmtana/0531/prod_extbnb_swizzle_inclusive_v3/v1/*/reco_stage_1_hist.root
+
+
+Technical details for datasets:
+
 Definitions of interest:
 
     -bash-4.1$ samweb list-definition-files --summary prod_extbnb_swizzle_inclusive_v3
