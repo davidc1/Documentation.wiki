@@ -36,3 +36,7 @@ In the "shrreclustercosmic" TFolder you can find the "_dedx_tree" TTree.
 The _dedx2_v shows the measured dE/dx along each segment for each reconstructed shower. 
 
 ![dedxall](http://www.nevis.columbia.edu/~dcaratelli/showandtell/dedxall.png)
+
+The dependence of the reconstructed dE/dx on track angle will also be interesting to study. Should we account for this in the likelihood? See some slides on this in [DocDB 15552](https://microboone-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=15552&filename=ShrReco_RecoLunch_05162018.pdf&version=2).
+
+![dedxangle](http://www.nevis.columbia.edu/~dcaratelli/showandtell/dEdxangle.png)
