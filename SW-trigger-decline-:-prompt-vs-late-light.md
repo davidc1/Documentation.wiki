@@ -3,6 +3,7 @@ This analysis concerns the study of promt-to-late light ratio as a function of t
 Datasets are available here:
 
     /pnfs/uboone/scratch/users/davidc/v06_74_00/pmtana/0531/prod_extbnb_swizzle_inclusive_v3/v1/*/reco_stage_1_hist.root
+    /uboone/data/users/davidc/SUMMER18/swtrigger/summedwf_v3.root (hadd)
 
 And they contain the following TTree (within the opdetana directory):
 
