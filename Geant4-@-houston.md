@@ -24,6 +24,11 @@ http://geant4.web.cern.ch/geant4/UserDocumentation/Doxygen/examples_doc/html/Exa
     module load root/06.04.00	
     cd /a/home/houston/dcaratelli/GEANT4/B1/build/
 
+To build (from build directory):
+
+    cmake -DGeant4_DIR=$G4DIR ../
+    make –j2 
+
 ./exampleB1 runDC.mac
 
 
