@@ -2,6 +2,10 @@
 
 [MicroBooNE metadata](https://microboone-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=2414&filename=metadata.pdf&version=4).
 
+Get metadata for a file:
+
+    get-metadata FILENAME
+
 non-empty files:
 
     samweb create-definition NAME "defname : ORIGINAL and event_count > 0"
