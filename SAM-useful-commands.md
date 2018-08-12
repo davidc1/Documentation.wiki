@@ -4,7 +4,7 @@
 
 Get metadata for a file:
 
-    get-metadata FILENAME
+    samweb get-metadata FILENAME
 
 non-empty files:
 
