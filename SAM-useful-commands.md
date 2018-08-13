@@ -2,6 +2,8 @@
 
 [MicroBooNE metadata](https://microboone-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=2414&filename=metadata.pdf&version=4).
 
+[SAMWebClient](https://cdcvs.fnal.gov/redmine/projects/sam-web-client/wiki).
+
 Get metadata for a file:
 
     samweb get-metadata FILENAME
