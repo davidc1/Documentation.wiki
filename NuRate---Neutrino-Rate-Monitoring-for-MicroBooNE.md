@@ -10,3 +10,6 @@ Files for development live here:
 
     /uboone/data/users/davidc/nurate/
 
+Optical precuts module:
+    
+    /uboone/app/users/davidc/v06_26_01_13/srcs/uboonecode/uboone/OpticalDetectorAna/DLPMTPreCuts/DLPMTPreCuts_module.cc
