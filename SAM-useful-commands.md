@@ -15,3 +15,7 @@ non-empty files:
 stride / limit / offset
 
     samweb create-definition NAME "defname : ORIGINAL with stride = XX"
+
+How to find a file:
+
+    samweb list-files "file_type data and file_format binary% and data_tier raw and run_number 5168.29"
