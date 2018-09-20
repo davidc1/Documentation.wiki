@@ -1,65 +1,61 @@
 How to look at Pandora Consolidated Output [from Giuseppe]
 
-`
+
     #include "larpandora/LArPandoraObjects/PFParticleMetadata.h"
 
-...
+      art::InputTag PfInputTag("pandora");
 
-  art::InputTag PfInputTag("pandora");
+      art::ValidHandle<std::vector<recob::PFParticle> > inputPfParticle = e.getValidHandle<std::vector<recob::PFParticle> >(PfInputTag);
 
-  art::ValidHandle<std::vector<recob::PFParticle> > inputPfParticle = e.getValidHandle<std::vector<recob::PFParticle> >(PfInputTag);
+      art::FindManyP< larpandoraobj::PFParticleMetadata > pfPartToMetadataAssoc(inputPfParticle, e, PfInputTag);
 
-  art::FindManyP< larpandoraobj::PFParticleMetadata > pfPartToMetadataAssoc(inputPfParticle, e, PfInputTag);
+        for (unsigned int inpf=0; inpf<inputPfParticle->size(); ++inpf) {
+        art::Ptr<recob::PFParticle> npfp(inputPfParticle,inpf);
+        std::cout << "inpf=" << inpf << " pdg=" << npfp->PdgCode() << " primary=" << npfp->IsPrimary() << " parent=" << npfp->Parent() << std::endl;
 
-    for (unsigned int inpf=0; inpf<inputPfParticle->size(); ++inpf) {
+          /*
 
-    art::Ptr<recob::PFParticle> npfp(inputPfParticle,inpf);
+            Here's the structure of these Metadata
 
-    std::cout << "inpf=" << inpf << " pdg=" << npfp->PdgCode() << " primary=" << npfp->IsPrimary() << " parent=" << npfp->Parent() << std::endl;
+            Primary PfParticles are either
 
-      /*
+            1) IsClearCosmic = 1 (for unambiguous cosmics)
 
-        Here's the structure of these Metadata
+            2) NuScore = 0.108586, SliceIndex = 1 (for cosmic slices)
 
-        Primary PfParticles are either
+            3) IsNeutrino = 1, NuScore = 0.170914, SliceIndex = 2 (for the nu slice)
 
-        1) IsClearCosmic = 1 (for unambiguous cosmics)
+            Then, for PfParticles that are daughter of the nu, the track score is saved, e.g.:
 
-        2) NuScore = 0.108586, SliceIndex = 1 (for cosmic slices)
+            4) TrackScore = 0.671488
 
-        3) IsNeutrino = 1, NuScore = 0.170914, SliceIndex = 2 (for the nu slice)
+            PfParticles that are not primary and that are not daugthers of the neutrino have empty Metadata
 
-        Then, for PfParticles that are daughter of the nu, the track score is saved, e.g.:
+           */
 
-        4) TrackScore = 0.671488
+          const std::vector< art::Ptr<larpandoraobj::PFParticleMetadata> > &pfParticleMetadataList(pfPartToMetadataAssoc.at(inpf));
 
-        PfParticles that are not primary and that are not daugthers of the neutrino have empty Metadata
-
-       */
-
-      const std::vector< art::Ptr<larpandoraobj::PFParticleMetadata> > &pfParticleMetadataList(pfPartToMetadataAssoc.at(inpf));
-
-      if (!pfParticleMetadataList.empty())
-
-        {
-
-               const art::Ptr<recob::PFParticle> pParticle(inputPfParticle, inpf);
-
-               for (unsigned int j=0; j<pfParticleMetadataList.size(); ++j)
+          if (!pfParticleMetadataList.empty())
 
             {
 
-                   const art::Ptr<larpandoraobj::PFParticleMetadata> &pfParticleMetadata(pfParticleMetadataList.at(j));
+                   const art::Ptr<recob::PFParticle> pParticle(inputPfParticle, inpf);
 
-                   const pandora::PropertiesMap &pfParticlePropertiesMap(pfParticleMetadata->GetPropertiesMap());
+                   for (unsigned int j=0; j<pfParticleMetadataList.size(); ++j)
 
-                   if (!pfParticlePropertiesMap.empty())
+                {
 
-                     std::cout << " Found PFParticle " << pParticle->Self() << " with: " << std::endl;
+                       const art::Ptr<larpandoraobj::PFParticleMetadata> &pfParticleMetadata(pfParticleMetadataList.at(j));
 
-                   for (pandora::PropertiesMap::const_iterator it = pfParticlePropertiesMap.begin(); it != pfParticlePropertiesMap.end(); ++it)
+                       const pandora::PropertiesMap &pfParticlePropertiesMap(pfParticleMetadata->GetPropertiesMap());
 
-                     std::cout << "  - " << it->first << " = " << it->second << std::endl;
+                       if (!pfParticlePropertiesMap.empty())
+
+                         std::cout << " Found PFParticle " << pParticle->Self() << " with: " << std::endl;
+
+                       for (pandora::PropertiesMap::const_iterator it = pfParticlePropertiesMap.begin(); it != pfParticlePropertiesMap.end(); ++it)
+
+                         std::cout << "  - " << it->first << " = " << it->second << std::endl;
 
             }
 
