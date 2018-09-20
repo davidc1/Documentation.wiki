@@ -1,6 +1,7 @@
 How to look at Pandora Consolidated Output [from Giuseppe]
 
-`#include "larpandora/LArPandoraObjects/PFParticleMetadata.h"
+`
+#include "larpandora/LArPandoraObjects/PFParticleMetadata.h"
 
 ...
 
