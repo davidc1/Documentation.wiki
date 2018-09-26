@@ -1,4 +1,4 @@
-This ppage describes how to access simple TTrees which contain raw PMT information.
+This page describes how to access simple TTrees which contain raw PMT information.
 
 Two trees are stored, one saving waveforms and information for each PMT, the other saving a sum of the waveform from all 32 PMTs.
 
