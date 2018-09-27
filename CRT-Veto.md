@@ -18,7 +18,9 @@ To produce TTrees:
     /uboone/data/users/davidc/CRTveto/TrackDump_Cosmic.fcl # to run matching using Cosmic flashes [for eff. measurement]
     /uboone/data/users/davidc/CRTveto/TrackDump_Beam.fcl # to use the veto
 
+Current analysis with output of TTrees:
 
+    https://github.com/davidc1/Documentation/blob/master/CRTveto.ipynb
 
 
 
