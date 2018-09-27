@@ -1,7 +1,11 @@
 CRT documentation [from Michelle]:
 
-    To produce TTrees that read in PMT and CRT hit information for veto:
+Status of CRT reconstruction:
+Merged files have CRT hits added to the raw files for a -2,+4 ms window around the event trigger.  A hit is formed when there is a time coincidence between two or more perpendicular strips in the same CRT module.
+A feature branch off of v06_26_01_16 (feature/mstancar_crt_tracking) has the latest code for making CRT tzeros and CRT tracks. 
+There are a series of presentations and an internal note in the docdb for documentation, almost all have David Lorca’s name associated to them as one of the authors.  Docdb 14811 in particular has details of the timing definitions and how to compare CRT times to that of the TPC and PMTs.
 
+To produce TTrees that read in PMT and CRT hit information for veto:
 
     setup uboonecode v06_26_01_16 -q e10:prof
     cd /uboone/app/users/davidc/v06_26_01_16/
