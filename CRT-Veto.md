@@ -1,3 +1,8 @@
+Status of CRT veto in LArSoft:
+
+The CRT veto module is currently in the [feature/crb_cosmic_crt_hit_filter](https://cdcvs.fnal.gov/redmine/projects/ubcrt/repository?utf8=%E2%9C%93&rev=feature%2Fcrb_cosmic_crt_hit_filter) branch of ubcrt.
+
+
 CRT documentation [from Michelle]:
 
 Status of CRT reconstruction:
