@@ -4,7 +4,8 @@ The CRT veto module is currently in the [feature/crb_cosmic_crt_hit_filter](http
 
 h3. CRT veto OpReco / TPC dropping module:
 
-    /uboone/data/users/davidc/CRTveto/run_opreco.fcl
+    /uboone/data/users/davidc/CRTveto/run_opreco.fcl 
+    /uboone/data/users/davidc/CRTveto/run_opreco_notpc.fcl  -> includes PMT optical precuts
 
 h3. CRT 1-week no-TPC data:
 
