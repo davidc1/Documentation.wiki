@@ -6,6 +6,11 @@ h3. CRT veto OpReco / TPC dropping module:
 
     /uboone/data/users/davidc/CRTveto/run_opreco.fcl
 
+h3. CRT 1-week no-TPC data:
+
+    davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432
+    davidc_prod_bnb_swizzle_crt_inclusive_v6_15340_15432
+
 CRT documentation [from Michelle]:
 
 Status of CRT reconstruction:
