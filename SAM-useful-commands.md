@@ -14,7 +14,7 @@ non-empty files:
 
 stride / limit / offset
 
-    samweb create-definition NAME "defname : ORIGINAL with stride = XX"
+    samweb create-definition NAME "defname : ORIGINAL with stride XX"
 
 How to find a file:
 
