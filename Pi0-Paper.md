@@ -9,3 +9,7 @@ Work area:
 UBRECO branch:
 
     davidc_pi0
+
+Backtracker example:
+
+    /uboone/app/users/wketchum/dev_areas/mcc8_4_drop/gallery_macros/TruthMatchTracks.C
