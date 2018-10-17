@@ -13,3 +13,8 @@ UBRECO branch:
 Backtracker example:
 
     /uboone/app/users/wketchum/dev_areas/mcc8_4_drop/gallery_macros/TruthMatchTracks.C
+
+
+TODO
+
+    1) Filter MC to keep only evens w/ pi0
