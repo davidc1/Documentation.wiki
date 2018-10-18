@@ -14,6 +14,9 @@ Backtracker example:
 
     /uboone/app/users/wketchum/dev_areas/mcc8_4_drop/gallery_macros/TruthMatchTracks.C
 
+MC Samples:
+
+    davidc_sel2ccpi0_ssnet_00 [02,03]
 
 TODO
 
