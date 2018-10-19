@@ -8,7 +8,7 @@ Work area:
 
 UBRECO branch:
 
-    davidc_pi0
+    pi0paper
 
 Backtracker example:
 
