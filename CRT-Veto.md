@@ -13,7 +13,15 @@ Output of jobs can be found from xml: /uboone/app/users/davidc/v06_26_01_16/grid
 h3. CRT 1-week no-TPC data:
 
     davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432
-    davidc_prod_bnb_swizzle_crt_inclusive_v6_15340_15432
+
+After processing:
+
+    off-beam NuMI (w/ precuts): /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/offbeamnumi_dlprecuts.txt
+    on-beam NuMI (w/ precuts): /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/onbeamnumi_dlprecuts.txt
+    off-beam NuMI (no precuts): /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/offbeamnumi.txt
+    on-beam NuMI (no precuts): /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/onbeamnumi.txt
+    on-beam BNB: /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/offbeambnb.txt
+    off-beam BNB: /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/onbeambnb.txt
 
 CRT documentation [from Michelle]:
 
