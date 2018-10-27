@@ -23,6 +23,15 @@ After processing:
     on-beam BNB: /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/offbeambnb.txt
     off-beam BNB: /pnfs/uboone/persistent/users/davidc/CRTveto/davidc_prod_notpc_swizzle_crt_inclusive_v6_15340_15432/onbeambnb.txt
 
+h3. Results:
+
+    BNB ON [42025 events]
+    TOP only: 8616/31375 (27.5%) vetoed
+    ALL : 16455/31375 (52.4%) vetoed
+    BNB OFF [48104 events]
+    TOP only: 12159/33079 (36.8%) vetoed
+    ALL : 21442/33079 (64.8%) vetoed
+
 CRT documentation [from Michelle]:
 
 Status of CRT reconstruction:
