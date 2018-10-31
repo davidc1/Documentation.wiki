@@ -2,7 +2,7 @@ MuCS samples are available on the [MCC9 wiki page](https://cdcvs.fnal.gov/redmin
 
 Definition:
 
-    data_mucs_run3_dev_mcc9_beta1_oct_reco_2d_larlite_reco2d
+    data_mucs_run3_dev_mcc9_beta1_oct_reco_2d_reco2
 
 Tasks:
 
