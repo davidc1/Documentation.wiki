@@ -19,6 +19,10 @@ check status:
 # prestaging
     samweb prestage-dataset
 
+# certificates:
+    kx509
+    voms-proxy-init -noregen -rfc --voms fermilab:/fermilab/uboone/Role=Analysis
+
 JOBSUB:
 
 Get info on specific job:
