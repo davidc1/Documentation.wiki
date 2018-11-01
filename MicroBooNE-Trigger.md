@@ -7,3 +7,4 @@ Definition:
 Tasks:
 
 1. Update MuCS reconstruction for MCC9. A branch in the ubreco [repository](https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_MuCSReco_MCC9) is being used for this.
+2. Check beam window within SWt window for all time and assess systematic on POT
