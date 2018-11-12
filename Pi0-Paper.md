@@ -18,6 +18,13 @@ MC Samples:
 
     davidc_sel2ccpi0_ssnet_00 [02,03] # all MC after SSNet tagging and vertex creation (200k)
     davidc_sel2ccpi0_ssnet_0X_pi0truth # all MC after truth filtering requiring final-state pi0
+    davidc_sel2ccpi0_mcc8_shrrecluster # after full reconstruction (all stages)
+
+DATA Samples:
+
+    davidc_sel2ccpi0_run1 # sel2 files
+    davidc_ccinclusive_run1 # CCinclusive
+    davidc_sel2ccpi0_run1_shrrecluster # after full reconstruction (all stages)
 
 Local woking area on laptop:
 
