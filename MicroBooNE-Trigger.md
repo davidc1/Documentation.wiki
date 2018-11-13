@@ -4,6 +4,10 @@ Definition:
 
     data_mucs_run3_dev_mcc9_beta1_oct_reco_2d_reco2
 
+Code development currently in v07_08_00:
+
+    /uboone/app/users/davidc/v07_08_00/
+
 Tasks:
 
 1. Update MuCS reconstruction for MCC9. A branch in the ubreco [repository](https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_MuCSReco_MCC9) is being used for this.
