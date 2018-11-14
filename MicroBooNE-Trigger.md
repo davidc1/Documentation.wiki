@@ -19,6 +19,16 @@ The OR of these datasets, and a decimated version (x10) can be found at:
 
     davidc_mucs_all
     davidc_mucs_all_stride10
+
+Alternatively:
+
+    samweb create-definition davidc_mucs_full "file_type data and data_tier raw and ub_project.stage mergemucs"
+    davidc_mucs_full
+    samweb create-definition davidc_mucs_full_stride10 "defname : davidc_mucs_full with stride 10"
+    davidc_mucs_full_stride10
+
+
+
 Tasks:
 
 1. Update MuCS reconstruction for MCC9. A branch in the ubreco [repository](https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_MuCSReco_MCC9) is being used for this.
