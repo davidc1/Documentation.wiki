@@ -11,11 +11,14 @@ Code development currently in v07_08_00:
 Datasets:
 
     prod_mucs_swizzle_inclusive_v3 -> run1 671k
-    prod_mucs_swizzle_crt_inclusive_v4 -> run2 360k
+    prod_mucs_swizzle_inclusive_v4 -> run2 360k
     prod_mucs_swizzle_crt_inclusive_v6 -> run3 284k
     prod_mucs_swizzle_crt_inclusive_v7 -> run4 17k
 
+The OR of these datasets, and a decimated version (x10) can be found at:
 
+    davidc_mucs_all
+    davidc_mucs_all_stride10
 Tasks:
 
 1. Update MuCS reconstruction for MCC9. A branch in the ubreco [repository](https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_MuCSReco_MCC9) is being used for this.
