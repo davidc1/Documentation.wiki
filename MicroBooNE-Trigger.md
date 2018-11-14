@@ -24,8 +24,17 @@ Alternatively:
 
     samweb create-definition davidc_mucs_full "file_type data and data_tier raw and ub_project.stage mergemucs"
     davidc_mucs_full
+    samweb list-definition-files --summary davidc_mucs_full
+    File count:	97991
+    Total size:	48018661519488
+    Event count:	1178558
+
     samweb create-definition davidc_mucs_full_stride10 "defname : davidc_mucs_full with stride 10"
     davidc_mucs_full_stride10
+    samweb list-definition-files --summary davidc_mucs_full_stride10
+    File count:	9800
+    Total size:	4789245168294
+    Event count:	117577
 
 
 
