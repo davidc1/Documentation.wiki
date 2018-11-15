@@ -36,7 +36,12 @@ Alternatively:
     Total size:	4789245168294
     Event count:	117577
 
-
+    samweb create-definition davidc_mucs_full_stride100 "defname : davidc_mucs_full_stride10 with stride 10"
+    davidc_mucs_full_stride100
+    samweb list-definition-files --summary davidc_mucs_full_stride100
+    File count:	980
+    Total size:	477902935879
+    Event count:	11724
 
 Tasks:
 
