@@ -9,3 +9,7 @@ https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/Gallery_Eve
 Data:
 
 https://microboone-exp.fnal.gov/at_work/AnalysisTools/data/ub_datasets_mcc8.html
+
+Notes:
+
+- MARLEY for simulation / measurement of efficiency. (throw out the prompt electron)
