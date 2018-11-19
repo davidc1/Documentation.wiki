@@ -2,6 +2,35 @@ Repository:
 
 https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_gammacatcher
 
+Setup (1t time):
+
+    source /grid/fermiapp/products/uboone/setup_uboone.sh
+    setup uboonecode v07_11_00 -q e17:prof
+    cd /uboone/app/$USER/
+    mkdir gammacatcher
+    export GAMMACATCHER=/uboone/app/$USER/gammacatcher
+    cd $GAMMACATCHER
+    mrb newDev
+    source localProducts_larsoft_v07_11_00_e17_prof/setup
+    cd srcs
+    mrb g ubreco
+    git checkout feature/davidc_gammacatcher
+    cd $MRB_BUILDDIR
+    mrb i -j32
+    mrbslp
+
+Setup (2+ time):
+
+    source /grid/fermiapp/products/uboone/setup_uboone.sh
+    setup uboonecode v07_11_00 -q e17:prof
+    export GAMMACATCHER=/uboone/app/$USER/gammacatcher
+    cd $GAMMACATCHER
+    source localProducts_larsoft_v07_11_00_e17_prof/setup
+    mrbsetenv
+    mrb i -j32
+    mrbslp
+
+
 Event display:
 
 https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/Gallery_Event_Display_-_How_To
