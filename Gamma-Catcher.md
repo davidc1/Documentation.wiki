@@ -47,6 +47,6 @@ Specific definitions of interest to us are:
     prod_reco_optfilter_bnb_ccinclusive_v15_unblind_mcc8  # CCinclusive on data
     prod_reco_optfilter_bnb_ccpi0_v14_unblind_mcc8  # CCpi0
 
-Notes:
+Notes 16/11:
 
 - MARLEY for simulation / measurement of efficiency. (throw out the prompt electron)
