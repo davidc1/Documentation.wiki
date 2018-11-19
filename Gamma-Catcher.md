@@ -30,6 +30,12 @@ Setup (2+ time):
     mrb i -j32
     mrbslp
 
+Building small code modifications (when you only modify code from an existing module)
+
+    cd $GAMMACATCHER/build_slf6.x86_64/ubreco/ubreco/GammaCatcher
+    make install -j
+
+To create your own module, follow instructions [here](https://github.com/davidc1/Documentation/wiki/Create-new-LArSoft-Module).
 
 Event display:
 
