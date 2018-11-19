@@ -37,13 +37,15 @@ Building small code modifications (when you only modify code from an existing mo
 
 To create your own module, follow instructions [here](https://github.com/davidc1/Documentation/wiki/Create-new-LArSoft-Module).
 
-Event display:
+[Event display instructions](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/Gallery_Event_Display_-_How_To)
 
-https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/Gallery_Event_Display_-_How_To
+Where to find the data!
 
-Data:
+MicroBooNE SAM definitions on the [AT page](https://microboone-exp.fnal.gov/at_work/AnalysisTools/data/ub_datasets_mcc8.html)
+Specific definitions of interest to us are:
 
-https://microboone-exp.fnal.gov/at_work/AnalysisTools/data/ub_datasets_mcc8.html
+    prod_reco_optfilter_bnb_ccinclusive_v15_unblind_mcc8  # CCinclusive on data
+    prod_reco_optfilter_bnb_ccpi0_v14_unblind_mcc8  # CCpi0
 
 Notes:
 
