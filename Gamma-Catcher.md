@@ -1,8 +1,8 @@
-Repository:
+h1. Repository and Analysis Code:
 
 https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_gammacatcher
 
-Setup (1t time):
+h3. Setup (1t time):
 
     source /grid/fermiapp/products/uboone/setup_uboone.sh
     setup uboonecode v07_11_00 -q e17:prof
@@ -19,7 +19,7 @@ Setup (1t time):
     mrb i -j32
     mrbslp
 
-Setup (2+ time):
+h3. Setup (2+ time):
 
     source /grid/fermiapp/products/uboone/setup_uboone.sh
     setup uboonecode v07_11_00 -q e17:prof
@@ -30,22 +30,32 @@ Setup (2+ time):
     mrb i -j32
     mrbslp
 
-Building small code modifications (when you only modify code from an existing module)
+h3. Building small code modifications (when you only modify code from an existing module)
 
     cd $GAMMACATCHER/build_slf6.x86_64/ubreco/ubreco/GammaCatcher
     make install -j
 
+h3. Example module:
+
+Located in GammaCatcher/Analysis/ExampleAna_module.cc. Can be run via:
+
+    lar -c $GAMMACATCHER/srcs/ubreco/ubreco/GammaCatcher/run_cosmicremoval.fcl -s ArtRootFile.root
+
+This creates an output root file `cosmicremoval_ana.root` with a TTree in `exampleana/_tree`.
+
 To create your own module, follow instructions [here](https://github.com/davidc1/Documentation/wiki/Create-new-LArSoft-Module).
 
-[Event display instructions](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/Gallery_Event_Display_-_How_To)
+h1. [Event display instructions](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/Gallery_Event_Display_-_How_To)
 
-Where to find the data!
+h1. Where to find the data!
 
 MicroBooNE SAM definitions on the [AT page](https://microboone-exp.fnal.gov/at_work/AnalysisTools/data/ub_datasets_mcc8.html)
 Specific definitions of interest to us are:
 
     prod_reco_optfilter_bnb_ccinclusive_v15_unblind_mcc8  # CCinclusive on data
     prod_reco_optfilter_bnb_ccpi0_v14_unblind_mcc8  # CCpi0
+
+To find files associated with these definitions [these](https://github.com/davidc1/Documentation/wiki/Finding-LArSoft-artROOT-files-w--SAM) instructions may be helpful.
 
 Notes 16/11:
 
