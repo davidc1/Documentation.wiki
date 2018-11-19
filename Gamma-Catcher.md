@@ -1,6 +1,6 @@
 ## Repository and Analysis Code:
 
-https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_gammacatcher
+[GammaCatcher](https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_gammacatcher)
 
 ### Setup (1t time):
 
