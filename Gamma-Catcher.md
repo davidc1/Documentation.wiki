@@ -14,9 +14,10 @@
     source localProducts_larsoft_v07_11_00_e17_prof/setup
     cd srcs
     mrb g ubreco
+    cd ubreco
     git checkout feature/davidc_gammacatcher
     cd $MRB_BUILDDIR
-    mrb i -j32
+    mrb i -j4 # or -j32 if on the uboonebuild01.fnal machine [to be used only for code building, not running analyses]
     mrbslp
 
 ### Setup (2+ time):
