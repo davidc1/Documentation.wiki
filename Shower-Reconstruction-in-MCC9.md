@@ -23,6 +23,10 @@ Currently reconstruction lives in the `ubreco` repository of MCC9 in the `shower
     cd $SHRRECOMCC9/build_slf6.x86_64/ubreco/ubreco/ShowerReco/ShrReco3D
     make install -j
 
+### Code location
+
+    /srcs/ubreco/ubreco/ShowerReco/ShrReco3D
+
 ### Running the code on Pandora's pattern recognition output:
 
     lar -c run_showerreco_pandora.fcl -s /path/to/input.root -o /uboone/data/users/$USER/output.root
