@@ -43,6 +43,10 @@ Alternatively:
     Total size:	477902935879
     Event count:	11724
 
+### Documentation:
+
+* [PMT mapping @ DocDB 7555](https://microboone-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=7555&filename=PMT%20Channel%20Map%20-%20DEC2015%203FEM%20-%20Sheet1.pdf&version=2)
+
 Tasks:
 
 1. Update MuCS reconstruction for MCC9. A branch in the ubreco [repository](https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_MuCSReco_MCC9) is being used for this.
