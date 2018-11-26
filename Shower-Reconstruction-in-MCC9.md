@@ -4,9 +4,9 @@ Currently reconstruction lives in the `ubreco` repository of MCC9 in the `shower
 
     source /grid/fermiapp/products/uboone/setup_uboone.sh
     setup uboonecode v07_11_00 -q e17:prof
-    cd /uboone/app/$USER/
+    cd /uboone/app/users/$USER/
     mkdir shrrecomcc9
-    export SHRRECOMCC9=/uboone/app/$USER/shrrecomcc9
+    export SHRRECOMCC9=/uboone/app/users/$USER/shrrecomcc9
     cd $SHRRECOMCC9
     mrb newDev
     source localProducts_larsoft_v07_11_00_e17_prof/setup
