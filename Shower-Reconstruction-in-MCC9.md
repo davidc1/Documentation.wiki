@@ -13,7 +13,7 @@ Currently reconstruction lives in the `ubreco` repository of MCC9 in the `shower
     cd srcs
     mrb g ubreco
     cd ubreco
-    git checkout feature/shrreco_mcc9
+    git checkout shrreco_MCC9
     cd $MRB_BUILDDIR
     mrb i -j4 # or -j32 if on the uboonebuild01.fnal machine [to be used only for code building, not running analyses]
     mrbslp
