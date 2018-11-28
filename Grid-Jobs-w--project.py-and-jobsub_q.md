@@ -32,3 +32,9 @@ Get info on specific job:
 Fetch job log:
 
     jobsub_fetchlog --jobid=JOBID
+
+Other debugging:
+
+[all job catalog](http://samweb.fnal.gov:8480/station_monitor/uboone/stations/uboone/projects)
+[fifemon](https://fifemon.fnal.gov/monitor/d/000000168/user-overview?var-cluster=fifebatch&var-user=davidc)
+[kibana](https://fifemon.fnal.gov/monitor/d/000000168/user-overview?var-cluster=fifebatch&var-user=davidc)
