@@ -2,7 +2,7 @@
 
 [GammaCatcher](https://cdcvs.fnal.gov/redmine/projects/ubreco/repository?utf8=%E2%9C%93&rev=feature%2Fdavidc_gammacatcher)
 
-### Setup (1t time):
+### Setup (1st time):
 
     source /grid/fermiapp/products/uboone/setup_uboone.sh
     setup uboonecode v07_11_00 -q e17:prof
@@ -57,6 +57,10 @@ Specific definitions of interest to us are:
     prod_reco_optfilter_bnb_ccpi0_v14_unblind_mcc8  # CCpi0
 
 To find files associated with these definitions [these](https://github.com/davidc1/Documentation/wiki/Finding-LArSoft-artROOT-files-w--SAM) instructions may be helpful.
+
+## Grabbing the CCinclusive neutrino candidate vertex and muon
+
+This is done in the module GammaCatcher/Analysis/LoadCCVertex_module.cc
 
 ## Notes
 
