@@ -24,6 +24,11 @@ The OR of these datasets, and a decimated version (x10) can be found at:
     davidc_mucs_all
     davidc_mucs_all_stride10
 
+MCC9 reco sample:
+
+    data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim
+    davidc_data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim_nonempty_stride2
+
 Alternatively:
 
     samweb create-definition davidc_mucs_full "file_type data and data_tier raw and ub_project.stage mergemucs"
