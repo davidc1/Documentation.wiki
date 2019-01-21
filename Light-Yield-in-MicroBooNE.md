@@ -1,5 +1,3 @@
-# MuCS studies to determine stability of light yield:
-
 ## External references:
 1. [Light yield with MuCS, preliminary studies by Aurelien LeBail](https://microboone-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=16810)
 2. [First look at MuCS data with MCC9](https://microboone-docdb.fnal.gov/cgi-bin/private/ShowDocument?docid=18982)
