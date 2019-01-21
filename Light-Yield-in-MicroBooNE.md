@@ -58,3 +58,45 @@ Small data-set currently available (MCC9 reco):
     
     data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim #10% of MuCS events
     davidc_data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim_nonempty_stride2 # 5% -> use this sample for devel.
+
+## MuCS Analysis
+
+The `MuCSTrackTagger` module stores a TTree (directory `MuCSTrackTaggerpandora` tree `_tree`) which contains track and PMT information for each track tagged by the MuCS, in addition to run/event number.
+
+```
+root [4] tree->Show(0)
+======> EVENT:0
+ run             = 5368
+ sub             = 21
+ evt             = 1062
+ ntag            = 1
+ _trk_len        = 244.053
+ _trk_start_x    = 104.161
+ _trk_start_y    = 116.647
+ _trk_start_z    = 633.417
+ _trk_end_x      = 213.803
+ _trk_end_y      = -101.173
+ _trk_end_z      = 638.255
+ _trk_dir_x      = -0.405962
+ _trk_dir_y      = 0.912014
+ _trk_dir_z      = -0.0585329
+ _trk_x_v        = (vector<float>*)0x55824cd27170
+ _trk_y_v        = (vector<float>*)0x55824c0f2800
+ _trk_z_v        = (vector<float>*)0x55824cf28510
+ nflash          = 1
+ _flash_pe       = 536.286
+ _flash_t        = -1
+ _flash_z        = 650.881
+ _flash_y        = 6.24876
+ _flash_zw       = 100.611
+ _flash_yw       = 42.9339
+ _gain_v         = (vector<double>*)0x55824cd92d70
+ _flash_pe_v     = (vector<double>*)0x55824cd48aa0
+ _flash_pe_v_corr = (vector<double>*)0x55824cd11610
+```
+
+The analysis code is avilable in a [Jupyter notebook](https://github.com/davidc1/Documentation/blob/master/MuCS_LightYield-Tutorial.ipynb)
+
+Tasks for the analysis:
+1. Perform PE/cm measurement in data for different run intervals using both gain and non-gain corrected PE measurements.
+2. Apply a common threshold to the PE used from each PMT to account for the fact that we don't want the PE spectrum to fall in and out of the threshold of 7 PE applied to the cosmic discriminator. Therefore, requiring that at minimum ~20 PE be recorded in a PMT in order to use that hit for the total PE/cm measurement should be appropriate.
