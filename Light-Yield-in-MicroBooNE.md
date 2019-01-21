@@ -33,3 +33,4 @@ for (unsigned int i=0; i!= geo->NOpDets(); ++i) {
     }                                                                                                                                                                                                       
    }    
 ```
+Note that the `MODULE_LIBRARIES` field of the `CMakeLists.txt` file in the directory where this code exists must include the library `larevt_CalibrationDBI_IOVData`.
