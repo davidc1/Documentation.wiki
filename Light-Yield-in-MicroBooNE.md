@@ -50,3 +50,11 @@ for (size_t t=0; t < trk_h->size(); t++) {
     # if the vector has size == 1 -> the association exists and the track is indeed a MuCS tagged track
     bool isMuCS = ctag_ptr_v.size();
 ```
+
+### MuCS samples
+Samples, stored as SAM datasets for MuCS data can be found on the [MicroBooNE Trigger](https://github.com/davidc1/Documentation/wiki/MicroBooNE-Trigger) wiki-page.
+
+Small data-set currently available (MCC9 reco):
+    
+    data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim #10% of MuCS events
+    davidc_data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim_nonempty_stride2 # 5% -> use this sample for devel.
