@@ -95,6 +95,11 @@ root [4] tree->Show(0)
  _flash_pe_v_corr = (vector<double>*)0x55824cd11610
 ```
 
+Files for DATA and MC are available on the MicroBooNE gpvm machines:
+
+    /uboone/data/users/davidc/MCC9/November/MuCS/MuCSTrackTagger_ana_DATA_v2.root
+    /uboone/data/users/davidc/MCC9/November/MuCS/MuCSTrackTagger_ana_MC_v2.root
+
 The analysis code is avilable in a [Jupyter notebook](https://github.com/davidc1/Documentation/blob/master/MuCS_LightYield-Tutorial.ipynb)
 
 Tasks for the analysis:
