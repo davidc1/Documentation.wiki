@@ -29,6 +29,10 @@ MCC9 reco sample:
     data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim
     davidc_data_mucs_full_stride10_mcc9.0_nov_reco_2d_reco2_slim_nonempty_stride2
 
+Also at:
+
+    https://microboone-exp.fnal.gov/at_work/AnalysisTools/data/ub_datasets_mcc9.0.html
+
 Alternatively:
 
     samweb create-definition davidc_mucs_full "file_type data and data_tier raw and ub_project.stage mergemucs"
