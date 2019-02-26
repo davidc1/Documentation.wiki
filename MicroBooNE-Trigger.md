@@ -6,6 +6,10 @@ Current ACPT-trigger selection available at `/uboone/app/users/davidc/v08_00_00_
 
     /uboone/app/users/davidc/v08_00_00_04/job/grid_acpttrig.xml
 
+With output NTuples going to:
+
+    /uboone/data/users/davidc/acpttrig/
+
 ### MuCS samples:
 
 MuCS samples are available on the [MCC9 wiki page](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/MCC9_Beta_Samples_#Tag-1-Release-MCC9-beta-1).
