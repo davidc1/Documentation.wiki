@@ -2,7 +2,11 @@
 
 Goal is to measure the pass-rate for the MicroBooNE common-optical-filter as a function of deposited energy in the detector. The common optical filter saves in the event record its performance in the data-product [`uboone::UbooneOpticalFilter`](https://cdcvs.fnal.gov/redmine/projects/ubobj/repository/revisions/master/entry/ubobj/Optical/UbooneOpticalFilter.h).
 
-### MuCS sammples:
+Current ACPT-trigger selection available at `/uboone/app/users/davidc/v08_00_00_04/srcs/ubreco/ubreco/T0Reco/ACPTtrig_module.cc` which is run via:
+
+    /uboone/app/users/davidc/v08_00_00_04/job/grid_acpttrig.xml
+
+### MuCS samples:
 
 MuCS samples are available on the [MCC9 wiki page](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/MCC9_Beta_Samples_#Tag-1-Release-MCC9-beta-1).
 
