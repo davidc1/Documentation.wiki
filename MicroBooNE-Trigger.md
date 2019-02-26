@@ -1,6 +1,6 @@
 ### MicroBooNE trigger rate measurement w/ ACPT tagged tracks
 
-Goal is to measure the pass-rate for the MicroBooNE common-optical-filter as a function of deposited energy in the detector. The common optical filter saves in the event record its performance in the data-product `uboone::UbooneOpticalFilter`.
+Goal is to measure the pass-rate for the MicroBooNE common-optical-filter as a function of deposited energy in the detector. The common optical filter saves in the event record its performance in the data-product [`uboone::UbooneOpticalFilter`](https://cdcvs.fnal.gov/redmine/projects/ubobj/repository/revisions/master/entry/ubobj/Optical/UbooneOpticalFilter.h).
 
 ### MuCS sammples:
 
