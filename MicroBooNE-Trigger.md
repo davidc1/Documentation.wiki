@@ -2,6 +2,8 @@
 
 Goal is to measure the pass-rate for the MicroBooNE common-optical-filter as a function of deposited energy in the detector. The common optical filter saves in the event record its performance in the data-product `uboone::UbooneOpticalFilter`.
 
+### MuCS sammples:
+
 MuCS samples are available on the [MCC9 wiki page](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/MCC9_Beta_Samples_#Tag-1-Release-MCC9-beta-1).
 
 MC files (on scratch!):
