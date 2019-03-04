@@ -20,3 +20,6 @@ enstore:/pnfs/uboone/data/uboone/recolite/prod_v08_00_00_01/data_extbnb_reco1_mc
 example file:
 
 `/pnfs/uboone/data/uboone/recolite/prod_v08_00_00_01/data_extbnb_reco1_mcc9/extbnb_G1/00/01/56/76/PhysicsRun-2018_3_21_13_57_11-0015676-00098_20190119T070126_ext_bnb_1_20190130T075731_optfilter_20190217T182953_reco1_postwcct_20190218T103802_reco2_lite.root`
+
+LArSoft module in `srcs/ubreco/ubreco/T0Reco`
+fhicl file is `run_acpttrig.fcl`
