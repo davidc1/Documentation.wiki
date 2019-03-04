@@ -1,5 +1,7 @@
 ### MicroBooNE trigger rate measurement w/ ACPT tagged tracks
 
+Technical details for the ACPT trigger tagger are [here](https://github.com/davidc1/Documentation/wiki/ACPT-triggered-tracks).
+
 Goal is to measure the pass-rate for the MicroBooNE common-optical-filter as a function of deposited energy in the detector. The common optical filter saves in the event record its performance in the data-product [`uboone::UbooneOpticalFilter`](https://cdcvs.fnal.gov/redmine/projects/ubobj/repository/revisions/master/entry/ubobj/Optical/UbooneOpticalFilter.h).
 
 Current ACPT-trigger selection available at `/uboone/app/users/davidc/v08_00_00_04/srcs/ubreco/ubreco/T0Reco/ACPTtrig_module.cc` which is run via:
