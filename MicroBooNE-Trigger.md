@@ -10,6 +10,10 @@ With output NTuples going to:
 
     /uboone/data/users/davidc/acpttrig/
 
+### MCC9 trigger validation:
+
+Webpage [here](https://github.com/davidc1/Documentation/wiki/Trigger-Validation-for-MCC9).
+
 ### MuCS samples:
 
 MuCS samples are available on the [MCC9 wiki page](https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/MCC9_Beta_Samples_#Tag-1-Release-MCC9-beta-1).
