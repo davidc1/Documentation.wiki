@@ -7,3 +7,13 @@ source localProductx.../setup
 ````
 
 Space-Charge calibartion on slide 9-10 of [DocDB 21052](https://microboone-docdb.fnal.gov/cgi-bin/private/RetrieveFile?docid=21052&filename=uBooneYoungTutorial_calibration.pdf&version=2)
+
+How to get files to run on:
+
+```
+-bash-4.1$ samweb list-definition-files prod_extbnb_optfilter_mcc9.0_reco2_lite_G1 > files.list; tail -n 1 files.list; rm files.list;
+PhysicsRun-2018_3_21_13_57_11-0015676-00098_20190119T070126_ext_bnb_1_20190130T075731_optfilter_20190217T182953_reco1_postwcct_20190218T103802_reco2_lite.root
+-bash-4.1$ samweb locate-file PhysicsRun-2018_3_21_13_57_11-0015676-00098_20190119T070126_ext_bnb_1_20190130T075731_optfilter_20190217T182953_reco1_postwcct_20190218T103802_reco2_lite.root
+enstore:/pnfs/uboone/data/uboone/recolite/prod_v08_00_00_01/data_extbnb_reco1_mcc9/extbnb_G1/00/01/56/76(508@vr0678m8)
+
+```
