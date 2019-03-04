@@ -27,3 +27,11 @@ fhicl file is `run_acpttrig.fcl`
 To run:
 
 `lar -c run_acpttrig.fcl -s PATH_TO_FILE.root`
+
+To make source code changes and build:
+
+```
+# make changes
+cd build_slf6.x86_64/ubreco/ubreco/T0Reco/
+make install -j
+```
