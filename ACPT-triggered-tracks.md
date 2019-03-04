@@ -23,3 +23,7 @@ example file:
 
 LArSoft module in `srcs/ubreco/ubreco/T0Reco`
 fhicl file is `run_acpttrig.fcl`
+
+To run:
+
+`lar -c run_acpttrig.fcl -s PATH_TO_FILE.root`
