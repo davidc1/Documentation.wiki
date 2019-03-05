@@ -42,3 +42,7 @@ make a tar-ball: `make_tar_uboone.sh -d localXXX/ local.tar`
 Move your tar file to, e.g. `/pnfs/uboone/resilient/users/vbasque/job/v08_00_00_07/local.tar`
 xml file is needed to submit jobs, e.g.
 `/uboone/app/users/vbasque/test_new_version_with_space_charge_file_actually_there/job/grid_acpttrig.xml`
+
+To submit:
+
+`project.py --xml grid_acpttrig.xml --stage acpttrig --submit`
