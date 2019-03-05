@@ -31,8 +31,17 @@ They are produced from the module `srcs/ubreco/ubreco/UBFlashFinder/TriggerValid
 ```
 Datasets:
 
-Run 2:
+Run 1:
+```
+-bash-4.1$ samweb create-definition davidc_prod_notpc_swizzle_inclusive_v3_stride_20 "defname : prod_notpc_swizzle_inclusive_v3 with stride 20"
+Dataset definition 'davidc_prod_notpc_swizzle_inclusive_v3_stride_20' has been created with id 70573967
+-bash-4.1$ samweb list-definition-files --summary davidc_prod_notpc_swizzle_inclusive_v3_stride_20
+File count:	1569
+Total size:	47831602003
+Event count:	490367
+```
 
+Run 2:
 ```
 -bash-4.1$ samweb create-definition davidc_prod_notpc_swizzle_inclusive_v4_stride_20 "defname : prod_notpc_swizzle_inclusive_v4 with stride 20"
 Dataset definition 'davidc_prod_notpc_swizzle_inclusive_v4_stride_20' has been created with id 70573748
