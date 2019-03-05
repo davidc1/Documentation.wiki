@@ -50,4 +50,23 @@ File count:	3974
 Total size:	84862378164
 Event count:	952098
 ```
+
+Run 3 [13697-14116]:
+```
+-bash-4.1$ samweb list-definition-files  --summary prod_notpc_swizzle_crt_inclusive_v6a
+File count:	3520
+Total size:	378525207484
+Event count:	1535054
+```
+
+Run 3 [14117-18960]
+```
+-bash-4.1$ samweb create-definition davidc_prod_notpc_swizzle_crt_inclusive_v6_20 "defname : prod_notpc_swizzle_crt_inclusive_v6 with stride 20"
+Dataset definition 'davidc_prod_notpc_swizzle_crt_inclusive_v6_20' has been created with id 70574547
+-bash-4.1$ samweb list-definition-files --summary davidc_prod_notpc_swizzle_crt_inclusive_v6_20
+File count:	2048
+Total size:	204390498557
+Event count:	967767
+```
+
 Output NTuples at `/uboone/data/users/davidc/trigvalidation/`
