@@ -29,4 +29,15 @@ They are produced from the module `srcs/ubreco/ubreco/UBFlashFinder/TriggerValid
   _pulse_tree->Branch("_largest_pe",  &_largest_pe,  "largest_pe/F"  );
 
 ```
+Datasets:
 
+Run 2:
+
+```
+-bash-4.1$ samweb create-definition davidc_prod_notpc_swizzle_inclusive_v4_stride_20 "defname : prod_notpc_swizzle_inclusive_v4 with stride 20"
+Dataset definition 'davidc_prod_notpc_swizzle_inclusive_v4_stride_20' has been created with id 70573748
+-bash-4.1$ samweb list-definition-files --summary davidc_prod_notpc_swizzle_inclusive_v4_stride_20
+File count:	3974
+Total size:	84862378164
+Event count:	952098
+```
