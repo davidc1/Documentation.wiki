@@ -50,3 +50,4 @@ File count:	3974
 Total size:	84862378164
 Event count:	952098
 ```
+Output NTuples at `/uboone/data/users/davidc/trigvalidation/`
