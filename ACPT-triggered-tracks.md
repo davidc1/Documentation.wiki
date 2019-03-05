@@ -1,6 +1,6 @@
 ```
 source /grid/fermiapp/products/uboone/setup_uboone.sh
-setup uboonecode v08_00_00_01 -q e17:prof
+setup uboonecode v08_00_00_07 -q e17:prof
 # cd to local repo
 source localProductx.../setup
 
@@ -35,3 +35,10 @@ To make source code changes and build:
 cd build_slf6.x86_64/ubreco/ubreco/T0Reco/
 make install -j
 ```
+
+Submit jobs:
+
+make a tar-ball: `make_tar_uboone.sh -d localXXX/ local.tar`
+Move your tar file to, e.g. `/pnfs/uboone/resilient/users/vbasque/job/v08_00_00_07/local.tar`
+xml file is needed to submit jobs, e.g.
+`/uboone/app/users/vbasque/test_new_version_with_space_charge_file_actually_there/job/grid_acpttrig.xml`
