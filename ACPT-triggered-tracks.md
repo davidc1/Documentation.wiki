@@ -50,6 +50,9 @@ To submit:
 ### Obtaining files without the common optical filter
 
 job xml: `/uboone/app/users/davidc/trigvalidation/job/data_bnb_ext_reco1_mcc9new.xml`
+
 Dataset: `prod_extbnb_swizzle_crt_inclusive_v6_G1` 
+
 dataset 1: `prod_extbnb_swizzle_crt_inclusive_v6_G1_recur_davidc_20190306200031_limit_500`
+
 dataset 2: `prod_extbnb_swizzle_crt_inclusive_v6_G1_recur_davidc_20190307075230_limit_500.`
