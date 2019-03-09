@@ -69,4 +69,24 @@ Total size:	204390498557
 Event count:	967767
 ```
 
+Run 2 [w/ TPC]
+```
+-bash-4.1$ samweb create-definition davidc_prod_extunbiased_reco_inclusive_v6_20 "defname : prod_extunbiased_reco_inclusive_v6 with stride 20"
+Dataset definition 'davidc_prod_extunbiased_reco_inclusive_v6_20' has been created with id 70584627
+-bash-4.1$ samweb list-definition-files --summary davidc_prod_extunbiased_reco_inclusive_v6_20
+File count:	3304
+Total size:	11898204363168
+Event count:	143342
+```
+
+Run1 [w/ TPC]
+```
+-bash-4.1$ samweb create-definition davidc_prod_extunbiased_reco_inclusive_v5_20 "defname : prod_extunbiased_reco_inclusive_v5 with stride 20"
+Dataset definition 'davidc_prod_extunbiased_reco_inclusive_v5_20' has been created with id 70584667
+-bash-4.1$ samweb list-definition-files --summary davidc_prod_extunbiased_reco_inclusive_v5_20
+File count:	1349
+Total size:	3812308351964
+Event count:	41240
+```
+
 Output NTuples at `/uboone/data/users/davidc/trigvalidation/`
