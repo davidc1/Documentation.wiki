@@ -1,0 +1,1 @@
+sudo openconnect --user=$USER vpn.fnal.govPOST https://vpn.fnal.gov/
