@@ -16,14 +16,14 @@ project.py:
 check status:
      jobsub_q --user=USERID
 
-# prestaging
+### prestaging
     samweb prestage-dataset
 
-# certificates:
+### certificates:
     kx509
     voms-proxy-init -noregen -rfc --voms fermilab:/fermilab/uboone/Role=Analysis
 
-JOBSUB:
+### JOBSUB:
 
 Get info on specific job:
 
@@ -33,7 +33,9 @@ Fetch job log:
 
     jobsub_fetchlog --jobid=JOBID
 
-Other debugging:
+### [Recursive datasets](https://cdcvs.fnal.gov/redmine/projects/uboonecode/wiki/Prod_recur).
+
+### Other debugging:
 
 [all job catalog](http://samweb.fnal.gov:8480/station_monitor/uboone/stations/uboone/projects)
 
