@@ -33,6 +33,43 @@ for (unsigned int i=0; i!= geo->NOpDets(); ++i) {
 ```
 Note that the `MODULE_LIBRARIES` field of the `CMakeLists.txt` file in the directory where this code exists must include the library `larevt_CalibrationDBI_IOVData`.
 
+### PMT mapping
+
+```
+OpChannel 0 @ [x,y,z] -> [-11.6415, 55.313, 951.861 ]
+OpChannel 1 @ [x,y,z] -> [-11.8345, 55.822, 911.065 ]
+OpChannel 2 @ [x,y,z] -> [-11.4175, 27.607, 989.712 ]
+OpChannel 3 @ [x,y,z] -> [-12.1765, -0.722, 865.599 ]
+OpChannel 4 @ [x,y,z] -> [-11.4545, -28.625, 990.356 ]
+OpChannel 5 @ [x,y,z] -> [-11.7755, -56.514, 951.865 ]
+OpChannel 6 @ [x,y,z] -> [-12.0585, -56.309, 911.939 ]
+OpChannel 7 @ [x,y,z] -> [-12.5405, 55.625, 751.884 ]
+OpChannel 8 @ [x,y,z] -> [-12.6615, 55.8, 711.073 ]
+OpChannel 9 @ [x,y,z] -> [-12.3045, -0.502, 796.208 ]
+OpChannel 10 @ [x,y,z] -> [-12.6245, -0.051, 664.203 ]
+OpChannel 11 @ [x,y,z] -> [-12.6045, -56.284, 751.905 ]
+OpChannel 12 @ [x,y,z] -> [-12.6125, -56.408, 711.274 ]
+OpChannel 13 @ [x,y,z] -> [-12.8735, 55.822, 540.929 ]
+OpChannel 14 @ [x,y,z] -> [-12.9835, 55.771, 500.134 ]
+OpChannel 15 @ [x,y,z] -> [-12.6515, -0.549, 585.284 ]
+OpChannel 16 @ [x,y,z] -> [-12.6185, -0.875, 453.096 ]
+OpChannel 17 @ [x,y,z] -> [-12.6205, -56.205, 540.616 ]
+OpChannel 18 @ [x,y,z] -> [-12.5945, -56.323, 500.221 ]
+OpChannel 19 @ [x,y,z] -> [-13.1865, 54.693, 328.212 ]
+OpChannel 20 @ [x,y,z] -> [-13.4175, 54.646, 287.976 ]
+OpChannel 21 @ [x,y,z] -> [-13.0855, -0.706, 373.839 ]
+OpChannel 22 @ [x,y,z] -> [-13.1505, -0.829, 242.014 ]
+OpChannel 23 @ [x,y,z] -> [-12.6485, -57.022, 328.341 ]
+OpChannel 24 @ [x,y,z] -> [-13.0075, -56.261, 287.639 ]
+OpChannel 25 @ [x,y,z] -> [-13.3965, 55.249, 128.354 ]
+OpChannel 26 @ [x,y,z] -> [-13.5415, 55.249, 87.7605 ]
+OpChannel 27 @ [x,y,z] -> [-13.4345, 27.431, 51.1015 ]
+OpChannel 28 @ [x,y,z] -> [-13.4415, -0.303, 173.743 ]
+OpChannel 29 @ [x,y,z] -> [-13.1525, -28.576, 50.4745 ]
+OpChannel 30 @ [x,y,z] -> [-13.2784, -56.203, 128.18 ]
+OpChannel 31 @ [x,y,z] -> [-13.2375, -56.615, 87.8695 ]
+```
+
 ### Obtaining MuCS tagged tracks in LArSoft.
 Tracks are tagged by the `MuCSTrackTagger` module by storing an association between a reconstructed track and the `anab::CosmicTag` object. This can be accessed via:
 
