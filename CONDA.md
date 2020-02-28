@@ -1,3 +1,6 @@
+Installing anaconda:
+`https://docs.anaconda.com/anaconda/install/linux/`
+
 ```
 conda create -n mypython3new python=3.7
 conda activate mypython3new
