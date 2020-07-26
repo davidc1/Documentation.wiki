@@ -29,6 +29,11 @@ Get info on specific job:
 
     jobsub_q --better-analyze --jobid=JOBID
 
+Remove held jobs:
+
+    jobsub_rm -G $EXPERIMENT --constraint '(JobStatus=?=5)&&(Owner=?="davidc")'
+
+
 Fetch job log:
 
     jobsub_fetchlog --jobid=JOBID
