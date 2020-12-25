@@ -8,4 +8,6 @@ Event filter:
 
 ```
 larevt/v08_01_00_05d/source/larevt/Filters/EventFilter_module.cc
+
+larevt/v08_01_00_05d/job/filters.fcl
 ```
