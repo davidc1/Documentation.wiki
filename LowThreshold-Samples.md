@@ -34,3 +34,5 @@ SliceID: `davidc_5E19_optfilter_lowthreshold_nslice_1228_v01`
 
 
 Reco1: `davidc_5E19_optfilter_lowthreshold_nslice_1228_v01_reco1_1228_v05`
+
+Reco2: `davidc_lowthreshold_5E19`
