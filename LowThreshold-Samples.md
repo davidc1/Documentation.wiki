@@ -18,6 +18,12 @@ Run1 C EXT input (from https://microboone-exp.fnal.gov/at_work/AnalysisTools/dat
 prod_extbnb_optfilter_mcc9.0_reco1_C1
 prod_extbnb_optfilter_mcc9.0_reco1_C2
 ```
+Run1 C EXT nslice filtered events:
+```
+prod_extbnb_swizzle_optfilter_inclusive_v3_C2_nslice_0109_v00
+prod_extbnb_swizzle_optfilter_inclusive_v3_C1_nslice_0109_v00
+```
+
 
 Event filter:
 
