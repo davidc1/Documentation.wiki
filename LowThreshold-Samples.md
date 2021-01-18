@@ -23,7 +23,11 @@ Run1 C EXT nslice filtered events:
 prod_extbnb_swizzle_optfilter_inclusive_v3_C2_nslice_0109_v00
 prod_extbnb_swizzle_optfilter_inclusive_v3_C1_nslice_0109_v00
 ```
-
+Run1 C EXT Reco1:
+```
+prod_extbnb_swizzle_optfilter_inclusive_v3_C1_nslice_0109_v00_reco1_0117_v00
+prod_extbnb_swizzle_optfilter_inclusive_v3_C2_nslice_0109_v00_reco1_0117_v00
+```
 
 Event filter:
 
