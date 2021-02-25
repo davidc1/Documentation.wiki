@@ -39,10 +39,18 @@ larevt/v08_01_00_05d/job/filters.fcl
 
 SAM definitions:
 
+5E19 BNB:
 
 SliceID: `davidc_5E19_optfilter_lowthreshold_nslice_1228_v01`
-
 
 Reco1: `davidc_5E19_optfilter_lowthreshold_nslice_1228_v01_reco1_1228_v05`
 
 Reco2: `davidc_lowthreshold_5E19`
+
+EXT C1:
+
+Reco1: `prod_extbnb_swizzle_optfilter_inclusive_v3_C1_nslice_0109_v00_reco1_0117_v00`
+
+EXT C2:
+
+Reco1: `prod_extbnb_swizzle_optfilter_inclusive_v3_C2_nslice_0109_v00_reco1_0117_v00`
