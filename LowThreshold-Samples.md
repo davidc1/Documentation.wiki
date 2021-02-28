@@ -58,3 +58,7 @@ EXT C2:
 Reco1: `prod_extbnb_swizzle_optfilter_inclusive_v3_C2_nslice_0109_v00_reco1_0117_v00`
 
 Reco2: (641/661) `davidc_lowthreshold_EXTC2`
+
+OVERLAY:
+
+Reco2: `davidc_lowthreshold_OVERLAY`
