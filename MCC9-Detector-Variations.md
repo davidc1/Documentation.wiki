@@ -1,7 +1,10 @@
 Hi David - sure, if you're up for running the detector variations yourself I don't see a problem with that. The only issue would be if there is a very large number of events to process, in which case things might go more quickly with access to the production team's priority job scheduling.
+
 Running the different detector variations is indeed just a matter of updating the fcl files. I'd suggest using the same uboonecode release for all variations though. Generally we use the latest MCC9.0 release for reco1 and the latest MCC9.1 release for reco2 (see https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/MCC9_Release_Page).
+
 Regarding workflows...
 The SCE and Recomb2 variations use the same reco2 workflow as the CV sample. These variations are applied in the reco1 stage, immediately after wirecell_g4_uboone.fcl . For SCE, insert wirecell_reg4_SCE_DataDrivenVar.fcl in between wirecell_g4_uboone.fcl and wirecell_detsim_overlay_uboone.fcl. For the Recomb2 variation, insert wirecell_reg4_recombination_2.fcl at this same location. For production, we generally run up to and including wirecell_g4_uboone.fcl in a first round of processing, and use the output of that dedicated gen/g4 stage as the common input to the CV, SCE, and Recomb2 reco1 stages.
+
 The wiremod and light yield variations are applied in the reco2 stage using CV reco1 inputs.
 
 Wiremod Reco2 Workflows:
