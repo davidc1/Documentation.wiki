@@ -15,4 +15,12 @@ conda install -c conda-forge xgboost
 conda install -c conda-forge shap
 ```
 
+Versions used:
+
+pandas: 1.1.1
+matplotlib: 3.3.1
+uproot: 3.12.0
+xgboost: 0.9.0
+shap 0.36.0
+
 `conda activate python3LEE`
