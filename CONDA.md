@@ -24,3 +24,7 @@ xgboost: 0.9.0
 shap 0.36.0
 
 `conda activate python3LEE`
+
+xgboost now 1.5.0 does not load pickles. To convert pickle files see:
+
+https://xgboost.readthedocs.io/en/latest/tutorials/saving_model.html#loading-pickled-file-from-different-version-of-xgboost
