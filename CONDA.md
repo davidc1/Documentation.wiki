@@ -15,8 +15,14 @@ conda install -c conda-forge xgboost
 conda install -c conda-forge shap
 ```
 
+xgboost: `conda install -c conda-forge/label/gcc7 xgboost` from:
+https://anaconda.org/conda-forge/xgboost
+
 Versions used:
 
+python: 3.7.9
+scipy: 1.5.2
+sklearn: 0.23.2
 pandas: 1.1.1
 matplotlib: 3.3.1
 uproot: 3.12.0
