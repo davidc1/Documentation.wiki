@@ -8,7 +8,7 @@ To setup python tools:
 
 `conda activate analysis`
 
-This allows you to use `numpy`, `pandas`, `matplotlib`, `uproot`, `scipy, `xgboost`. See details [here](https://github.com/davidc1/Documentation/wiki/CONDA). 
+This allows you to use `numpy`, `pandas`, `matplotlib`, `uproot`, `scipy`, `xgboost`. See details [here](https://github.com/davidc1/Documentation/wiki/CONDA). 
 
 To use a Jupyter nobteook interactively you need to SSH in a special way. See below:
 
