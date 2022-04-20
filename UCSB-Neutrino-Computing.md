@@ -4,6 +4,25 @@ To setup ROOT [v6.12/06]:
 
 `source /homes/dcaratelli/ROOT/root/bin/thisroot.sh`
 
+Add the code below to the end of your `~/.bashrc` file:
+
+```
+# >>> conda initialize >>>                                                                                                                                               
+# !! Contents within this block are managed by 'conda init' !!                                                                                                           
+__conda_setup="$('/usr/bin/miniforge3/bin/conda' 'shell.bash' 'hook' 2> /dev/null)"
+if [ $? -eq 0 ]; then
+    eval "$__conda_setup"
+else
+    if [ -f "/usr/bin/miniforge3/etc/profile.d/conda.sh" ]; then
+        . "/usr/bin/miniforge3/etc/profile.d/conda.sh"
+    else
+        export PATH="/usr/bin/miniforge3/bin:$PATH"
+    fi
+fi
+unset __conda_setup
+# <<< conda initialize <<<  
+```
+
 To setup python tools:
 
 `conda activate analysis`
