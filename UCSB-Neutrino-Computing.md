@@ -13,8 +13,7 @@ This allows you to use `numpy`, `pandas`, `matplotlib`, `uproot`, `scipy`, `xgbo
 To use a Jupyter nobteook interactively you need to SSH in a special way. See below:
 
 ```
-ssh -L 8000:localhost:8000 dcaratelli@neutrino.physics.ucsb.edu
-conda activate analysis
+ssh -L 8000:localhost:8000 <USERNAME>@neutrino.physics.ucsb.edu
 ```
 
 Then navigate to where your Jupyter notebook lives on the server, start jupyter with `jupyter notebook --no-browser --port=8000 --ip=0.0.0.0` and on your web browser load the webpage that you see on the screen in the terminal. e.g. `http://neutrino.physics.ucsb.edu:8000/?token=.....`
