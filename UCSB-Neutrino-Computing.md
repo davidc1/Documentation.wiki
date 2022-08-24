@@ -38,3 +38,13 @@ ssh -L 8000:localhost:8000 <USERNAME>@neutrino.physics.ucsb.edu
 Then navigate to where your Jupyter notebook lives on the server, start jupyter with `jupyter notebook --no-browser --port=8000 --ip=0.0.0.0` and on your web browser load the webpage that you see on the screen in the terminal. e.g. `http://neutrino.physics.ucsb.edu:8000/?token=.....`
 
 Data should be stored at `/net/cms24/cms24r0/neutrino/` under your respective area.
+
+
+### Cmake installation
+
+Instructions from: https://cmake.org/install/
+```
+./bootstrap --prefix=/usr/local/
+make
+sudo make install
+```
