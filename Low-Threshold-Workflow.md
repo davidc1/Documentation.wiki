@@ -1,4 +1,4 @@
-# Generation stage:
+## HEPEVT generation:
 
 The first step needed is to generate the list of events you want to simulate. This requires using the HEPEVT format to produce a text file containing the desired particles
 
@@ -9,7 +9,9 @@ Once the HEPEVT files are available, they need to be formatted in a way that all
 
 `/pnfs/uboone/resilient/users/davidc/HEPEVT/electrons/`
 
-# Once the input HEPEVT files are ready, the LArSoft generation can start.
+## LArSoft processing
+
+Once the input HEPEVT files are ready, the LArSoft generation can start.
 
 The LArSoft processing is split in several stages:
 1. generation of the simulated events based on the HEPEVT input files.
@@ -17,6 +19,15 @@ The LArSoft processing is split in several stages:
 3. high-level reconstruction (pattern recognition)
 4. analysis code to produce NTuples
 Each of these needs to be run separately, which makes the process a bit cumbersome. You will want to keep track of your progress for each stage, for example saving the location of your ouput in a google-doc or spreadsheet.
+
+### LArSoft generation
+
+An example of the XML file you will want to run is here: `/exp/uboone/app/users/davidc/LOWTHRESHOLD/gen_overlay.xml`
+Make sure you make a local copy of this file. You will need to update many of the fields inside it.
+
+
+To run this XML, use the command:
+`project.py --xml submission_overlay.xml --stage electrons --submit`
 
 ### Reminder for GPVM setup:
 1. Setup the SL7 container on the gpvm: `/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh`
