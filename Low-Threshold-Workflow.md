@@ -1,4 +1,4 @@
-Generation stage:
+# Generation stage:
 
 The first step needed is to generate the list of events you want to simulate. This requires using the HEPEVT format to produce a text file containing the desired particles
 
@@ -9,9 +9,16 @@ Once the HEPEVT files are available, they need to be formatted in a way that all
 
 `/pnfs/uboone/resilient/users/davidc/HEPEVT/electrons/`
 
-Once the input HEPEVT files are ready, the LArSoft generation can start.
+# Once the input HEPEVT files are ready, the LArSoft generation can start.
 
-Reminder for GPVM setup:
+The LArSoft processing is split in several stages:
+1. generation of the simulated events based on the HEPEVT input files.
+2. simulation of the detector response, and low-level reconstruction of charge energy deposits on wires
+3. high-level reconstruction (pattern recognition)
+4. analysis code to produce NTuples
+Each of these needs to be run separately, which makes the process a bit cumbersome. You will want to keep track of your progress for each stage, for example saving the location of your ouput in a google-doc or spreadsheet.
+
+### Reminder for GPVM setup:
 1. Setup the SL7 container on the gpvm: `/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh`
 2. Setup MicroBooNE's MCC9 environment: `source /grid/fermiapp/products/uboone/setup_uboone_mcc9.sh`
 3. Setup the `uboonecode` version required: `setup uboonecode v08_00_00_XX -q e17:prof` with `XX` equal to the version needed.
