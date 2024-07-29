@@ -9,3 +9,9 @@ Once the HEPEVT files are available, they need to be formatted in a way that all
 
 `/pnfs/uboone/resilient/users/davidc/HEPEVT/electrons/`
 
+Once the input HEPEVT files are ready, the LArSoft generation can start.
+
+Reminder for GPVM setup:
+1. Setup the SL7 container on the gpvm: `/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh`
+2. Setup MicroBooNE's MCC9 environment: `source /grid/fermiapp/products/uboone/setup_uboone_mcc9.sh`
+3. Setup the `uboonecode` version required: `setup uboonecode v08_00_00_XX -q e17:prof` with `XX` equal to the version needed.
