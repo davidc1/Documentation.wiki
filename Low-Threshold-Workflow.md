@@ -27,7 +27,7 @@ Make sure you make a local copy of this file. You will need to update many of th
 
 
 To run this XML, use the command:
-`project.py --xml submission_overlay.xml --stage electrons --submit`
+`project.py --xml gen_overlay.xml --stage electrons --submit`
 
 ### Reminder for GPVM setup:
 1. Setup the SL7 container on the gpvm: `/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh`
