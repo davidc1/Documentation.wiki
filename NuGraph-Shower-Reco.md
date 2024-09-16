@@ -11,4 +11,5 @@ setup uboonecode v08_00_00_82 -q e17:prof
 ```
 
 Step 1: save shower hits and pandora vertex:
+
 `lar -c run_nugraphshowerhits.fcl -s /pnfs/uboone/persistent/users/cerati/NuGraph-uboone-mcc9/nues-500files_0.root`
