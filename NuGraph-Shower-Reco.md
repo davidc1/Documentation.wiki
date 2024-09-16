@@ -1,0 +1,14 @@
+ubreco git branch: davidc_nugraph_showerreco
+
+Giuseppe's files: `/pnfs/uboone/persistent/users/cerati/NuGraph-uboone-mcc9/`
+David's reco showers & NTuples: `pnfs/uboone/persistent/users/davidc/NuGraph/`
+
+Setup:
+```
+/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh
+source /grid/fermiapp/products/uboone/setup_uboone_mcc9.sh
+setup uboonecode v08_00_00_82 -q e17:prof
+```
+
+Step 1: save shower hits and pandora vertex:
+`lar -c run_nugraphshowerhits.fcl -s /pnfs/uboone/persistent/users/cerati/NuGraph-uboone-mcc9/nues-500files_0.root`
