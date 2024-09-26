@@ -1,4 +1,4 @@
-ubreco git branch: davidc_nugraph_showerreco
+ubreco git branch: `davidc_nugraph_showerreco`
 
 Giuseppe's files: `/pnfs/uboone/persistent/users/cerati/NuGraph-uboone-mcc9/`
 David's reco showers & NTuples: `pnfs/uboone/persistent/users/davidc/NuGraph/`
