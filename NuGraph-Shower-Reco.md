@@ -48,7 +48,12 @@ After building the code, need to make a local tar ball, e.g.:
 make_tar_uboone.sh -d localProducts_larsoft_v10_00_01_e26_prof/ /pnfs/uboone/resilient/users/davidc/jobs/v10_00_01/local.tar
 ```
 
-To launch jobs, below is an example XML which I use to submit jobs
+To launch jobs, below is an example XML which I use to submit jobs with the following command:
+
+```
+project.py --xml grid_nugraph.xml --stage nueopenntuple --submit
+```
+
 ```
 <?xml version="1.0"?>
 
