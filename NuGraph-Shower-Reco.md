@@ -13,6 +13,12 @@ Need to set up local uboonecode with these repositories:
 ubreco -> feature/cerati-NuGraphMCC10
 ubana -> feature/cerati-NuGraphMCC10
 uboonedata -> feature/davidc_nugraph
+uboonecode -> feature/cerati-NuGraphMCC10
+```
+
+After building the code, need to make a local tar ball, e.g.:
+```
+make_tar_uboone.sh -d localProducts_larsoft_v10_00_01_e26_prof/ /pnfs/uboone/resilient/users/davidc/jobs/v10_00_01/local.tar
 ```
 
 ## OLD
