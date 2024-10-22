@@ -8,12 +8,39 @@ source /cvmfs/uboone.opensciencegrid.org/products/setup_uboone.sh
 setup uboonecode v10_00_01 -q e26:prof
 ```
 
-Need to set up local uboonecode with these repositories:
+
+
+Need to set up local uboonecode with several repositories with the following branches:
 ```
 ubreco -> feature/cerati-NuGraphMCC10
 ubana -> feature/cerati-NuGraphMCC10
 uboonedata -> feature/davidc_nugraph
 uboonecode -> feature/cerati-NuGraphMCC10
+```
+Full setup steps:
+```
+mkdir /uboone/app/users/$USER/v10_00_01
+cd /uboone/app/users/$USER/v10_00_01
+mrb newDev
+source localProducts_larsoft_v10_00_01_e26_prof/setup
+cd srcs/
+mrb g -t UBOONE_SUITE_v10_00_01 ubana
+cd ubana
+git checkout feature/cerati-NuGraphMCC10
+mrb g -t UBOONE_SUITE_v10_00_01 ubreco
+cd ubreco
+git checkout feature/cerati-NuGraphMCC10
+mrb g -t UBOONE_SUITE_v10_00_01 uboonecode
+cd uboonecode
+git checkout feature/cerati-NuGraphMCC10
+mrb g -t UBOONE_SUITE_v10_00_01 uboonedata
+cd uboonedata
+git checkout feature/davidc_nugraph
+cd $MRB_TOP/srcs
+cd $MRB_BUILDDIR
+mrbsetenv
+mrb i -j
+mrbslp
 ```
 
 After building the code, need to make a local tar ball, e.g.:
@@ -21,7 +48,7 @@ After building the code, need to make a local tar ball, e.g.:
 make_tar_uboone.sh -d localProducts_larsoft_v10_00_01_e26_prof/ /pnfs/uboone/resilient/users/davidc/jobs/v10_00_01/local.tar
 ```
 
-To launch jobs, here is an example XML:
+To launch jobs, below is an example XML which I use to submit jobs
 ```
 <?xml version="1.0"?>
 
