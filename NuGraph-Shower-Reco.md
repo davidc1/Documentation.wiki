@@ -127,6 +127,27 @@ RD_REQUESTTIMEOUT=3600 </jobsub>
     <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
   </stage>
 
+  <stage name="nueopenntuple">
+    <!--<inputdef>&nueopen;</inputdef>-->
+    <inputlist>/pnfs/uboone/persistent/users/davidc/jobs/v10_00_01/nueopen_showers.txt</inputlist>
+    <fcl>run_neutrinoselectionfilter_run1_overlay_cc0pinp.fcl</fcl>
+    <outdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&nueopen;_ntuple/&version;</outdir>
+    <logdir>/pnfs/uboone/scratch/users/&user;/&release;/&name;/&date;/&nueopen;_ntuple/&version;</logdir>
+    <workdir>/pnfs/uboone/scratch/users/&user;/work/&release;/&name;/&date;/&nueopen;_ntuple/&version;</workdir>
+    <bookdir>/exp/uboone/data/users/&user;/book/&release;/&name;/&date;/&nueopen;_ntuple/&version;</bookdir>
+    <datatier>reconstructed</datatier>
+    <defname>&name;_&tag;_reco</defname>
+    <check>0</check>
+    <memory>2000</memory>
+    <disk>20GB</disk>
+    <numjobs>1300</numjobs>
+    <maxfilesperjob>1</maxfilesperjob>
+    <schema>gsiftp</schema> <!-- Herb's work-around -->
+    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=255 -e X\
+RD_REQUESTTIMEOUT=3600 </jobsub>
+    <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
+  </stage>
+
 ```
 
 ## OLD
