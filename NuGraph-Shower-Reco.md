@@ -27,14 +27,17 @@ cd srcs/
 mrb g -t UBOONE_SUITE_v10_00_01 ubana
 cd ubana
 git checkout feature/cerati-NuGraphMCC10
+cd $MRB_SOURCE
 mrb g -t UBOONE_SUITE_v10_00_01 ubreco
 cd ubreco
 git checkout feature/cerati-NuGraphMCC10
+cd $MRB_SOURCE
 mrb g -t UBOONE_SUITE_v10_00_01 uboonecode
 cd uboonecode
 git checkout feature/cerati-NuGraphMCC10
+cd $MRB_SOURCE
 mrb g -t UBOONE_SUITE_v10_00_01 uboonedata
-cd uboonedata
+cd $MRB_SOURCE/uboonedata
 git checkout feature/davidc_nugraph
 cd $MRB_TOP/srcs
 cd $MRB_BUILDDIR
