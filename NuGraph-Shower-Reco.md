@@ -1,5 +1,20 @@
 ## 10/12
 
+Setup:
+
+```
+/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh
+source /cvmfs/uboone.opensciencegrid.org/products/setup_uboone.sh
+setup uboonecode v10_00_01 -q e26:prof
+```
+
+Need to set up local uboonecode with these repositories:
+```
+ubreco -> feature/cerati-NuGraphMCC10
+ubana -> feature/cerati-NuGraphMCC10
+uboonedata -> feature/davidc_nugraph
+```
+
 ## OLD
 
 ubreco git branch: `davidc_nugraph_showerreco`
