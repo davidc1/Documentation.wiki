@@ -19,8 +19,8 @@ uboonecode -> feature/cerati-NuGraphMCC10
 ```
 Full setup steps:
 ```
-mkdir /uboone/app/users/$USER/v10_00_01
-cd /uboone/app/users/$USER/v10_00_01
+mkdir /exp/uboone/app/users/$USER/v10_00_01
+cd /exp/uboone/app/users/$USER/v10_00_01
 mrb newDev
 source localProducts_larsoft_v10_00_01_e26_prof/setup
 cd srcs/
