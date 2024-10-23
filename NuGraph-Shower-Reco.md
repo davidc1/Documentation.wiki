@@ -122,8 +122,7 @@ project.py --xml grid_nugraph.xml --stage nueopenntuple --submit
     <numjobs>2000</numjobs>
     <maxfilesperjob>1</maxfilesperjob>
     <schema>gsiftp</schema> <!-- Herb's work-around -->
-    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=255 -e X\
-RD_REQUESTTIMEOUT=3600 </jobsub>
+    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=255 -e XRD_REQUESTTIMEOUT=3600 </jobsub>
     <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
   </stage>
 
@@ -143,11 +142,19 @@ RD_REQUESTTIMEOUT=3600 </jobsub>
     <numjobs>1300</numjobs>
     <maxfilesperjob>1</maxfilesperjob>
     <schema>gsiftp</schema> <!-- Herb's work-around -->
-    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=255 -e X\
-RD_REQUESTTIMEOUT=3600 </jobsub>
+    <jobsub>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)' -e XRD_CONNECTIONRETRY=32 -e XRD_REDIRECTLIMIT=255 -e XRD_REQUESTTIMEOUT=3600 </jobsub>
     <jobsub_start>--expected-lifetime=24h --append_condor_requirements='(TARGET.HAS_CVMFS_uboone_opensciencegrid_org==true)'</jobsub_start>
   </stage>
 
+<!-- file type -->
+  <filetype>&file_type;</filetype>
+
+  <!-- run type -->
+  <runtype>&run_type;</runtype>
+
+</project>
+
+</job>
 ```
 
 To calculate the number of jobs to submit we need to know how many files are in each sample:
