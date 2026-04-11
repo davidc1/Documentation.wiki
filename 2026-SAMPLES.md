@@ -1,3 +1,8 @@
 on gpvms:
 
-`/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh -i /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:jsl`
+```
+/cvmfs/uboone.opensciencegrid.org/bin/shell_apptainer.sh -i /cvmfs/singularity.opensciencegrid.org/fermilab/fnal-dev-sl7:jsl
+source /grid/fermiapp/products/uboone/setup_uboone.sh
+setup uboonecode v10_04_07_13 -q e26:prof
+cd /exp/uboone/app/users/davidc/v10_04_07_13
+```
