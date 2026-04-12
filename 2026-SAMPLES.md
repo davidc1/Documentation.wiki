@@ -5,4 +5,7 @@ on gpvms:
 source /grid/fermiapp/products/uboone/setup_uboone.sh
 setup uboonecode v10_04_07_13 -q e26:prof
 cd /exp/uboone/app/users/davidc/v10_04_07_13
+source localProducts_larsoft_v10_04_07_01_e26_prof/setup
+mrbsetnev
+mrbslp
 ```
