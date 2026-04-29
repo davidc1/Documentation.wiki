@@ -14,7 +14,8 @@ cd srcs
 mrb g -t UBOONE_SUITE_v10_04_07_13 ubana
 source localProducts_<version>/setup
 cd $MRB_BUILDDIR
-mrbslp
+mrbsetenv
+mrb i -j4
 ```
 
 ```
