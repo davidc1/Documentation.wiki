@@ -33,3 +33,15 @@ source local<version>/setup
 mrbsetenv
 mrbslp
 ```
+
+### Running NTuple Maker Code
+
+MCC9 SURPRISE samples are documented here: https://cdcvs.fnal.gov/redmine/projects/uboone-physics-analysis/wiki/MCC910_Samples
+
+Fhicl files to run NTuple production:
+[run_neutrinoselectionfilter_wiremod_run4_overlay_cc0pinp.fcl](https://github.com/uboone/ubana/blob/develop/ubana/searchingfornues/Selection/job/run_neutrinoselectionfilter_wiremod_run4_overlay_cc0pinp.fcl)
+
+```
+lar -c run_neutrinoselectionfilter_wiremod_run4_overlay_cc0pinp.fcl -s /PATH/TO/INPUT.root -n -1
+```
+
