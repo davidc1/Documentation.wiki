@@ -10,6 +10,7 @@ cd /exp/uboone/app/users/$USER/
 mkdir WORKAREA
 cd WORKAREA
 mrb newDev
+source local<version>/setup
 cd srcs
 mrb g -t UBOONE_SUITE_v10_04_07_13 ubana
 source localProducts_<version>/setup
